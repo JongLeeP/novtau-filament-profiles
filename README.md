@@ -3,8 +3,9 @@
 Official machine-readable specification dataset and slicer reference for **NOVTAU** (`Novtau Technology Co., Ltd.`) 3D printing filaments.
 
 - **Website:** https://novtau.com
-- **Technical Documents & Compliance Reports:** https://novtau.com/technical-documents
-- **PETG Technical Data Sheet (PDF):** https://novtau.com/downloads/novtau-petg-tds-v1.pdf
+- **Technical Documents & Compliance Reports (Rev. 1.0 TDS, 61/61 grades live):** https://novtau.com/technical-documents
+- **Per-Grade TDS PDF Pattern:** `https://novtau.com/downloads/novtau-<slug>-tds-v1.pdf` (full 61-grade index table below)
+- **Legacy PETG GT106 PDF:** https://novtau.com/downloads/novtau-petg-tds-v1.pdf
 - **Contact:** sales@novtau.com
 - **Manufacturing Location:** Qiuchang Industrial Park, Huiyang District, Huizhou, Guangdong, China
 
@@ -19,7 +20,7 @@ Official machine-readable specification dataset and slicer reference for **NOVTA
 |---|---|
 | [`data/novtau-grades.json`](data/novtau-grades.json) | Complete machine-readable JSON covering all **61** published NOVTAU filament grades, process windows, product URLs, PETG GT106 COA mechanical reference, and PLA compliance test metadata. |
 | [`data/novtau-grades.csv`](data/novtau-grades.csv) | Flat UTF-8 CSV table with 1-to-1 parity across all 61 grades for spreadsheets, ERP/MES import, print-farm indexing, and automated tooling. |
-| [`scripts/validate.py`](scripts/validate.py) | Standalone verification script checking JSON/CSV integrity, 61-slug parity, temperature range sanity, compliance scope wording, and absence of local paths or credentials. |
+| [`scripts/validate.py`](scripts/validate.py) | Standalone verification script checking JSON/CSV integrity, 61-slug parity, temperature range sanity, compliance scope wording, TDS URL coverage (61/61), stock-color totals, and absence of local paths or credentials. |
 
 ---
 
@@ -113,6 +114,116 @@ Applies **only** to standard unfilled PETG grades (excludes `petg-cf` and `petg-
 
 ---
 
+---
+
+## Live Technical Documentation — Rev. 1.0 TDS, 61 of 61 Grades
+
+Every published grade now ships its own single-page **Rev. 1.0 Technical Data Sheet** as a public PDF. The machine-readable source of truth is [`data/novtau-grades.json`](data/novtau-grades.json) → `grades[].tds_pdf_url`.
+
+- **Document index (human):** https://novtau.com/technical-documents
+- **URL pattern:** `https://novtau.com/downloads/novtau-<slug>-tds-v1.pdf`
+- **Coverage:** 61 of 61 grades (100%), 1 page each, revision `Rev. 1.0`
+- **Stock colors:** **477** total live colors across all grades (`grades[].stock_colors`, `total_stock_colors` at JSON root)
+- **Compliance tiers:** 20 grades carry the PLA RoHS/REACH/MSDS tested reference, 1 grade (`petg-basic`) carries the GT106 COA reference, 40 grades are batch-COA-on-request
+- **Legacy alias:** `https://novtau.com/downloads/novtau-petg-tds-v1.pdf` remains live for `petg-basic` link compatibility
+
+### TDS & Stock-Color Index
+
+| Slug | Grade | Series | Stock Colors | TDS Doc ID | TDS Rev. 1.0 PDF |
+|---|---|---|---:|---|---|
+| [`pla-basic`](https://novtau.com/filaments/pla-basic) | PLA Basic | PLA | 26 | `TDS-PLA-BASIC-V1` | [PDF](https://novtau.com/downloads/novtau-pla-basic-tds-v1.pdf) |
+| [`pla-matte`](https://novtau.com/filaments/pla-matte) | PLA Matte | PLA | 30 | `TDS-PLA-MATTE-V1` | [PDF](https://novtau.com/downloads/novtau-pla-matte-tds-v1.pdf) |
+| [`pla-silk-plus`](https://novtau.com/filaments/pla-silk-plus) | PLA Silk+ | PLA | 23 | `TDS-PLA-SILK-PLUS-V1` | [PDF](https://novtau.com/downloads/novtau-pla-silk-plus-tds-v1.pdf) |
+| [`pla-translucent`](https://novtau.com/filaments/pla-translucent) | PLA Translucent | PLA | 14 | `TDS-PLA-TRANSLUCENT-V1` | [PDF](https://novtau.com/downloads/novtau-pla-translucent-tds-v1.pdf) |
+| [`pla-tough-plus`](https://novtau.com/filaments/pla-tough-plus) | PLA Tough+ | PLA | 10 | `TDS-PLA-TOUGH-PLUS-V1` | [PDF](https://novtau.com/downloads/novtau-pla-tough-plus-tds-v1.pdf) |
+| [`pla-silk-multi-color`](https://novtau.com/filaments/pla-silk-multi-color) | PLA Silk Multi-Color | PLA | 7 | `TDS-PLA-SILK-MULTI-COLOR-V1` | [PDF](https://novtau.com/downloads/novtau-pla-silk-multi-color-tds-v1.pdf) |
+| [`pla-basic-gradient`](https://novtau.com/filaments/pla-basic-gradient) | PLA Basic Gradient | PLA | 6 | `TDS-PLA-BASIC-GRADIENT-V1` | [PDF](https://novtau.com/downloads/novtau-pla-basic-gradient-tds-v1.pdf) |
+| [`pla-sparkle`](https://novtau.com/filaments/pla-sparkle) | PLA Sparkle | PLA | 6 | `TDS-PLA-SPARKLE-V1` | [PDF](https://novtau.com/downloads/novtau-pla-sparkle-tds-v1.pdf) |
+| [`pla-metal`](https://novtau.com/filaments/pla-metal) | PLA Metal | PLA | 3 | `TDS-PLA-METAL-V1` | [PDF](https://novtau.com/downloads/novtau-pla-metal-tds-v1.pdf) |
+| [`pla-marble`](https://novtau.com/filaments/pla-marble) | PLA Marble | PLA | 3 | `TDS-PLA-MARBLE-V1` | [PDF](https://novtau.com/downloads/novtau-pla-marble-tds-v1.pdf) |
+| [`pla-wood`](https://novtau.com/filaments/pla-wood) | PLA Wood | PLA | 5 | `TDS-PLA-WOOD-V1` | [PDF](https://novtau.com/downloads/novtau-pla-wood-tds-v1.pdf) |
+| [`pla-glow`](https://novtau.com/filaments/pla-glow) | PLA Glow | PLA | 2 | `TDS-PLA-GLOW-V1` | [PDF](https://novtau.com/downloads/novtau-pla-glow-tds-v1.pdf) |
+| [`pla-cf`](https://novtau.com/filaments/pla-cf) | PLA-CF | PLA | 6 | `TDS-PLA-CF-V1` | [PDF](https://novtau.com/downloads/novtau-pla-cf-tds-v1.pdf) |
+| [`petg-basic`](https://novtau.com/filaments/petg-basic) | PETG Basic | PETG | 47 | `TDS-PETG-BASIC-V1` | [PDF](https://novtau.com/downloads/novtau-petg-basic-tds-v1.pdf) |
+| [`petg-translucent`](https://novtau.com/filaments/petg-translucent) | PETG Translucent | PETG | 17 | `TDS-PETG-TRANSLUCENT-V1` | [PDF](https://novtau.com/downloads/novtau-petg-translucent-tds-v1.pdf) |
+| [`petg-cf`](https://novtau.com/filaments/petg-cf) | PETG-CF | PETG | 1 | `TDS-PETG-CF-V1` | [PDF](https://novtau.com/downloads/novtau-petg-cf-tds-v1.pdf) |
+| [`abs`](https://novtau.com/filaments/abs) | ABS | ABS / ASA | 7 | `TDS-ABS-V1` | [PDF](https://novtau.com/downloads/novtau-abs-tds-v1.pdf) |
+| [`asa`](https://novtau.com/filaments/asa) | ASA | ABS / ASA | 12 | `TDS-ASA-V1` | [PDF](https://novtau.com/downloads/novtau-asa-tds-v1.pdf) |
+| [`abs-gf`](https://novtau.com/filaments/abs-gf) | ABS-GF | ABS / ASA | 2 | `TDS-ABS-GF-V1` | [PDF](https://novtau.com/downloads/novtau-abs-gf-tds-v1.pdf) |
+| [`asa-cf`](https://novtau.com/filaments/asa-cf) | ASA-CF | ABS / ASA | 1 | `TDS-ASA-CF-V1` | [PDF](https://novtau.com/downloads/novtau-asa-cf-tds-v1.pdf) |
+| [`tpu-95a-high-flow`](https://novtau.com/filaments/tpu-95a-high-flow) | TPU 95A High-Flow | TPU | 12 | `TDS-TPU-95A-HF-V1` | [PDF](https://novtau.com/downloads/novtau-tpu-95a-high-flow-tds-v1.pdf) |
+| [`tpu-flexible`](https://novtau.com/filaments/tpu-flexible) | TPU Flexible | TPU | 12 | `TDS-TPU-FLEXIBLE-V1` | [PDF](https://novtau.com/downloads/novtau-tpu-flexible-tds-v1.pdf) |
+| [`pc`](https://novtau.com/filaments/pc) | PC | PC | 3 | `TDS-PC-V1` | [PDF](https://novtau.com/downloads/novtau-pc-tds-v1.pdf) |
+| [`pa6-cf`](https://novtau.com/filaments/pa6-cf) | PA6-CF | PA / PET | 1 | `TDS-PA6-CF-V1` | [PDF](https://novtau.com/downloads/novtau-pa6-cf-tds-v1.pdf) |
+| [`pet-cf`](https://novtau.com/filaments/pet-cf) | PET-CF | PA / PET | 1 | `TDS-PET-CF-V1` | [PDF](https://novtau.com/downloads/novtau-pet-cf-tds-v1.pdf) |
+| [`pla-pearl`](https://novtau.com/filaments/pla-pearl) | PLA Pearl | PLA | 5 | `TDS-PLA-PEARL-V1` | [PDF](https://novtau.com/downloads/novtau-pla-pearl-tds-v1.pdf) |
+| [`pla-photochromic`](https://novtau.com/filaments/pla-photochromic) | PLA Photochromic | PLA | 3 | `TDS-PLA-PHOTOCHROMIC-V1` | [PDF](https://novtau.com/downloads/novtau-pla-photochromic-tds-v1.pdf) |
+| [`pla-thermochromic`](https://novtau.com/filaments/pla-thermochromic) | PLA Thermochromic | PLA | 3 | `TDS-PLA-THERMOCHROMIC-V1` | [PDF](https://novtau.com/downloads/novtau-pla-thermochromic-tds-v1.pdf) |
+| [`pla-matte-multi-color`](https://novtau.com/filaments/pla-matte-multi-color) | PLA Matte Multi-Color | PLA | 5 | `TDS-PLA-MATTE-MULTI-COLOR-V1` | [PDF](https://novtau.com/downloads/novtau-pla-matte-multi-color-tds-v1.pdf) |
+| [`petg-multi-color`](https://novtau.com/filaments/petg-multi-color) | PETG Multi-Color | PETG | 6 | `TDS-PETG-MULTI-COLOR-V1` | [PDF](https://novtau.com/downloads/novtau-petg-multi-color-tds-v1.pdf) |
+| [`petg-metal`](https://novtau.com/filaments/petg-metal) | PETG Metallic | PETG | 3 | `TDS-PETG-METAL-V1` | [PDF](https://novtau.com/downloads/novtau-petg-metal-tds-v1.pdf) |
+| [`petg-sparkle`](https://novtau.com/filaments/petg-sparkle) | PETG Sparkle | PETG | 3 | `TDS-PETG-SPARKLE-V1` | [PDF](https://novtau.com/downloads/novtau-petg-sparkle-tds-v1.pdf) |
+| [`petg-marble`](https://novtau.com/filaments/petg-marble) | PETG Marble | PETG | 1 | `TDS-PETG-MARBLE-V1` | [PDF](https://novtau.com/downloads/novtau-petg-marble-tds-v1.pdf) |
+| [`pla-lite`](https://novtau.com/filaments/pla-lite) | PLA Lite | PLA | 16 | `TDS-PLA-LITE-V1` | [PDF](https://novtau.com/downloads/novtau-pla-lite-tds-v1.pdf) |
+| [`pla-high-speed`](https://novtau.com/filaments/pla-high-speed) | PLA High-Speed | PLA | 6 | `TDS-PLA-HIGH-SPEED-V1` | [PDF](https://novtau.com/downloads/novtau-pla-high-speed-tds-v1.pdf) |
+| [`pla-chameleon`](https://novtau.com/filaments/pla-chameleon) | PLA Chameleon | PLA | 10 | `TDS-PLA-CHAMELEON-V1` | [PDF](https://novtau.com/downloads/novtau-pla-chameleon-tds-v1.pdf) |
+| [`sign-letter`](https://novtau.com/filaments/sign-letter) | Sign Letter Blackout | PLA | 13 | `TDS-SIGN-LETTER-V1` | [PDF](https://novtau.com/downloads/novtau-sign-letter-tds-v1.pdf) |
+| [`petg-matte`](https://novtau.com/filaments/petg-matte) | PETG Matte | PETG | 16 | `TDS-PETG-MATTE-V1` | [PDF](https://novtau.com/downloads/novtau-petg-matte-tds-v1.pdf) |
+| [`petg-glow`](https://novtau.com/filaments/petg-glow) | PETG Glow | PETG | 11 | `TDS-PETG-GLOW-V1` | [PDF](https://novtau.com/downloads/novtau-petg-glow-tds-v1.pdf) |
+| [`petg-ht`](https://novtau.com/filaments/petg-ht) | PETG HT | PETG | 3 | `TDS-PETG-HT-V1` | [PDF](https://novtau.com/downloads/novtau-petg-ht-tds-v1.pdf) |
+| [`abs-cf`](https://novtau.com/filaments/abs-cf) | ABS-CF | ABS / ASA | 1 | `TDS-ABS-CF-V1` | [PDF](https://novtau.com/downloads/novtau-abs-cf-tds-v1.pdf) |
+| [`asa-gf`](https://novtau.com/filaments/asa-gf) | ASA-GF | ABS / ASA | 1 | `TDS-ASA-GF-V1` | [PDF](https://novtau.com/downloads/novtau-asa-gf-tds-v1.pdf) |
+| [`tpu-75a`](https://novtau.com/filaments/tpu-75a) | TPU 75A | TPU | 5 | `TDS-TPU-75A-V1` | [PDF](https://novtau.com/downloads/novtau-tpu-75a-tds-v1.pdf) |
+| [`tpu-80a`](https://novtau.com/filaments/tpu-80a) | TPU 80A | TPU | 4 | `TDS-TPU-80A-V1` | [PDF](https://novtau.com/downloads/novtau-tpu-80a-tds-v1.pdf) |
+| [`tpu-85a`](https://novtau.com/filaments/tpu-85a) | TPU 85A | TPU | 12 | `TDS-TPU-85A-V1` | [PDF](https://novtau.com/downloads/novtau-tpu-85a-tds-v1.pdf) |
+| [`tpu-90a`](https://novtau.com/filaments/tpu-90a) | TPU 90A | TPU | 11 | `TDS-TPU-90A-V1` | [PDF](https://novtau.com/downloads/novtau-tpu-90a-tds-v1.pdf) |
+| [`tpu-98a`](https://novtau.com/filaments/tpu-98a) | TPU 98A | TPU | 1 | `TDS-TPU-98A-V1` | [PDF](https://novtau.com/downloads/novtau-tpu-98a-tds-v1.pdf) |
+| [`tpu-72d`](https://novtau.com/filaments/tpu-72d) | TPU 72D | TPU | 7 | `TDS-TPU-72D-V1` | [PDF](https://novtau.com/downloads/novtau-tpu-72d-tds-v1.pdf) |
+| [`tpu-75d`](https://novtau.com/filaments/tpu-75d) | TPU 75D | TPU | 2 | `TDS-TPU-75D-V1` | [PDF](https://novtau.com/downloads/novtau-tpu-75d-tds-v1.pdf) |
+| [`tpu-silk`](https://novtau.com/filaments/tpu-silk) | TPU Silk | TPU | 2 | `TDS-TPU-SILK-V1` | [PDF](https://novtau.com/downloads/novtau-tpu-silk-tds-v1.pdf) |
+| [`tpu-multi-color`](https://novtau.com/filaments/tpu-multi-color) | TPU Multi-Color | TPU | 5 | `TDS-TPU-MULTI-COLOR-V1` | [PDF](https://novtau.com/downloads/novtau-tpu-multi-color-tds-v1.pdf) |
+| [`tpu-glow`](https://novtau.com/filaments/tpu-glow) | TPU Glow | TPU | 7 | `TDS-TPU-GLOW-V1` | [PDF](https://novtau.com/downloads/novtau-tpu-glow-tds-v1.pdf) |
+| [`tpu-antibacterial`](https://novtau.com/filaments/tpu-antibacterial) | TPU Antibacterial | TPU | 1 | `TDS-TPU-ANTIBACTERIAL-V1` | [PDF](https://novtau.com/downloads/novtau-tpu-antibacterial-tds-v1.pdf) |
+| [`peba`](https://novtau.com/filaments/peba) | PEBA | TPU | 7 | `TDS-PEBA-V1` | [PDF](https://novtau.com/downloads/novtau-peba-tds-v1.pdf) |
+| [`pc-abs`](https://novtau.com/filaments/pc-abs) | PC/ABS | PC | 1 | `TDS-PC-ABS-V1` | [PDF](https://novtau.com/downloads/novtau-pc-abs-tds-v1.pdf) |
+| [`pa6`](https://novtau.com/filaments/pa6) | PA6 | PA / PET | 12 | `TDS-PA6-V1` | [PDF](https://novtau.com/downloads/novtau-pa6-tds-v1.pdf) |
+| [`pom`](https://novtau.com/filaments/pom) | POM | PA / PET | 12 | `TDS-POM-V1` | [PDF](https://novtau.com/downloads/novtau-pom-tds-v1.pdf) |
+| [`abs-fr`](https://novtau.com/filaments/abs-fr) | ABS-FR | PA / PET | 2 | `TDS-ABS-FR-V1` | [PDF](https://novtau.com/downloads/novtau-abs-fr-tds-v1.pdf) |
+| [`abs-esd`](https://novtau.com/filaments/abs-esd) | ABS-ESD | PA / PET | 1 | `TDS-ABS-ESD-V1` | [PDF](https://novtau.com/downloads/novtau-abs-esd-tds-v1.pdf) |
+| [`petg-chameleon`](https://novtau.com/filaments/petg-chameleon) | PETG Chameleon | PETG | 10 | `TDS-PETG-CHAMELEON-V1` | [PDF](https://novtau.com/downloads/novtau-petg-chameleon-tds-v1.pdf) |
+| [`hips`](https://novtau.com/filaments/hips) | HIPS | PA / PET | 12 | `TDS-HIPS-V1` | [PDF](https://novtau.com/downloads/novtau-hips-tds-v1.pdf) |
+
+---
+
+## Engineering Guides & Calibration Assets
+
+Published, indexable engineering guides backing the parameters in this dataset:
+
+| Guide | Focus |
+|---|---|
+| [PETG HT vs PETG vs ABS — High-Temperature Selection](https://novtau.com/resources/guides/petg-ht-vs-petg-vs-abs-high-temp-guide) | Heat resistance, warp control, and enclosure requirements for warm-environment parts |
+| [3 kg / 5 kg Large Spools for Print Farms](https://novtau.com/resources/guides/3kg-5kg-large-spool-print-farm-guide) | Spool handling, dryer fitment, and changeover economics for continuous farm production |
+| [PA6-CF vs PET-CF — Industrial Drying & Process Windows](https://novtau.com/resources/guides/pa6-cf-vs-pet-cf-industrial-drying-guide) | Moisture uptake, drying profiles, and nozzle/bed settings for CF-filled nylon and PET |
+| [PLA Tough+ vs PLA High-Speed — Print Farm Throughput](https://novtau.com/resources/guides/pla-tough-plus-vs-pla-high-speed-print-farm-guide) | Impact performance vs flow-limited throughput trade-offs at farm scale |
+
+### Calibration Swatch Kit (Live on Thingiverse)
+
+- **Calibration swatch kit:** https://www.thingiverse.com/thing:7444494 — printable swatch/step-gauge set for verifying flow, tolerance, and surface finish against the specs in [`data/novtau-grades.csv`](data/novtau-grades.csv).
+
+---
+
+## Production Capacity & Trade Terms
+
+| Item | Value |
+|---|---|
+| Monthly capacity | **600+ tonnes/month** |
+| Production lines | **70+ lines**, continuously expanding |
+| Factory area | **10,000+ m²** |
+| Filament diameter | **1.75 mm ± 0.02 mm** |
+| Trade terms | **EXW / FOB / CIF / DAP / DDP** |
+
+---
+
 ## Open-Source Database & Slicer Ecosystem Status
 
 | Project | Status | Reference |
@@ -122,6 +233,7 @@ Applies **only** to standard unfilled PETG grades (excludes `petg-cf` and `petg-
 | **OpenPrintTag Material Database** | Open PR (brand + 26 core materials) | [OpenPrintTag/openprinttag-database#384](https://github.com/OpenPrintTag/openprinttag-database/pull/384) |
 | **OrcaSlicer** | Open PR (labeled `profile`) | [OrcaSlicer/OrcaSlicer#17509](https://github.com/OrcaSlicer/OrcaSlicer/pull/17509) |
 | **Bambu Studio** | Open PR | [bambulab/BambuStudio#13121](https://github.com/bambulab/BambuStudio/pull/13121) |
+| **Thingiverse** | Live calibration swatch kit | [thing:7444494](https://www.thingiverse.com/thing:7444494) |
 
 ---
 
@@ -133,7 +245,7 @@ Run the built-in validator (Python 3.10+, standard library only):
 python scripts/validate.py
 ```
 
-The validator checks JSON/CSV parse integrity, exact 61-grade slug parity, numeric temperature/drying bounds, PETG GT106 applicability exclusions, PLA-only compliance wording, and scans the repository for accidental local paths or credentials.
+The validator checks JSON/CSV parse integrity, exact 61-grade slug parity, numeric temperature/drying bounds, PETG GT106 applicability exclusions, PLA-only compliance wording, 61/61 Rev. 1.0 TDS URL coverage, the 477 stock-color total, and scans the repository for accidental local paths or credentials.
 
 ---
 

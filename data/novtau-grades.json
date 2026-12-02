@@ -152,6 +152,10 @@
       "print_speed_min_mm_s": null,
       "print_speed_max_mm_s": 300,
       "product_url": "https://novtau.com/filaments/pla-basic",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-pla-basic-tds-v1.pdf",
+      "tds_doc_id": "TDS-PLA-BASIC-V1",
+      "compliance_tier": "pla-tested-reference",
+      "stock_colors": 26,
       "compliance_scope": "PLA RoHS/REACH/MSDS tested (sample NT-PLA-WH; reports via https://novtau.com/technical-documents)"
     },
     {
@@ -181,6 +185,10 @@
       "print_speed_min_mm_s": null,
       "print_speed_max_mm_s": 300,
       "product_url": "https://novtau.com/filaments/pla-matte",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-pla-matte-tds-v1.pdf",
+      "tds_doc_id": "TDS-PLA-MATTE-V1",
+      "compliance_tier": "pla-tested-reference",
+      "stock_colors": 30,
       "compliance_scope": "PLA RoHS/REACH/MSDS tested (sample NT-PLA-WH; reports via https://novtau.com/technical-documents)"
     },
     {
@@ -210,6 +218,10 @@
       "print_speed_min_mm_s": null,
       "print_speed_max_mm_s": 250,
       "product_url": "https://novtau.com/filaments/pla-silk-plus",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-pla-silk-plus-tds-v1.pdf",
+      "tds_doc_id": "TDS-PLA-SILK-PLUS-V1",
+      "compliance_tier": "pla-tested-reference",
+      "stock_colors": 23,
       "compliance_scope": "PLA RoHS/REACH/MSDS tested (sample NT-PLA-WH; reports via https://novtau.com/technical-documents)"
     },
     {
@@ -239,6 +251,10 @@
       "print_speed_min_mm_s": null,
       "print_speed_max_mm_s": 200,
       "product_url": "https://novtau.com/filaments/pla-translucent",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-pla-translucent-tds-v1.pdf",
+      "tds_doc_id": "TDS-PLA-TRANSLUCENT-V1",
+      "compliance_tier": "pla-tested-reference",
+      "stock_colors": 14,
       "compliance_scope": "PLA RoHS/REACH/MSDS tested (sample NT-PLA-WH; reports via https://novtau.com/technical-documents)"
     },
     {
@@ -268,6 +284,10 @@
       "print_speed_min_mm_s": null,
       "print_speed_max_mm_s": 200,
       "product_url": "https://novtau.com/filaments/pla-tough-plus",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-pla-tough-plus-tds-v1.pdf",
+      "tds_doc_id": "TDS-PLA-TOUGH-PLUS-V1",
+      "compliance_tier": "pla-tested-reference",
+      "stock_colors": 10,
       "compliance_scope": "PLA RoHS/REACH/MSDS tested (sample NT-PLA-WH; reports via https://novtau.com/technical-documents)"
     },
     {
@@ -297,6 +317,10 @@
       "print_speed_min_mm_s": null,
       "print_speed_max_mm_s": 250,
       "product_url": "https://novtau.com/filaments/pla-silk-multi-color",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-pla-silk-multi-color-tds-v1.pdf",
+      "tds_doc_id": "TDS-PLA-SILK-MULTI-COLOR-V1",
+      "compliance_tier": "pla-tested-reference",
+      "stock_colors": 7,
       "compliance_scope": "PLA RoHS/REACH/MSDS tested (sample NT-PLA-WH; reports via https://novtau.com/technical-documents)"
     },
     {
@@ -326,6 +350,10 @@
       "print_speed_min_mm_s": null,
       "print_speed_max_mm_s": 250,
       "product_url": "https://novtau.com/filaments/pla-basic-gradient",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-pla-basic-gradient-tds-v1.pdf",
+      "tds_doc_id": "TDS-PLA-BASIC-GRADIENT-V1",
+      "compliance_tier": "pla-tested-reference",
+      "stock_colors": 6,
       "compliance_scope": "PLA RoHS/REACH/MSDS tested (sample NT-PLA-WH; reports via https://novtau.com/technical-documents)"
     },
     {
@@ -355,6 +383,10 @@
       "print_speed_min_mm_s": null,
       "print_speed_max_mm_s": 200,
       "product_url": "https://novtau.com/filaments/pla-sparkle",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-pla-sparkle-tds-v1.pdf",
+      "tds_doc_id": "TDS-PLA-SPARKLE-V1",
+      "compliance_tier": "pla-tested-reference",
+      "stock_colors": 6,
       "compliance_scope": "PLA RoHS/REACH/MSDS tested (sample NT-PLA-WH; reports via https://novtau.com/technical-documents)"
     },
     {
@@ -384,6 +416,10 @@
       "print_speed_min_mm_s": null,
       "print_speed_max_mm_s": 200,
       "product_url": "https://novtau.com/filaments/pla-metal",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-pla-metal-tds-v1.pdf",
+      "tds_doc_id": "TDS-PLA-METAL-V1",
+      "compliance_tier": "pla-tested-reference",
+      "stock_colors": 3,
       "compliance_scope": "PLA RoHS/REACH/MSDS tested (sample NT-PLA-WH; reports via https://novtau.com/technical-documents)"
     },
     {
@@ -413,6 +449,10 @@
       "print_speed_min_mm_s": null,
       "print_speed_max_mm_s": 200,
       "product_url": "https://novtau.com/filaments/pla-marble",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-pla-marble-tds-v1.pdf",
+      "tds_doc_id": "TDS-PLA-MARBLE-V1",
+      "compliance_tier": "pla-tested-reference",
+      "stock_colors": 3,
       "compliance_scope": "PLA RoHS/REACH/MSDS tested (sample NT-PLA-WH; reports via https://novtau.com/technical-documents)"
     },
     {
@@ -442,6 +482,10 @@
       "print_speed_min_mm_s": null,
       "print_speed_max_mm_s": 150,
       "product_url": "https://novtau.com/filaments/pla-wood",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-pla-wood-tds-v1.pdf",
+      "tds_doc_id": "TDS-PLA-WOOD-V1",
+      "compliance_tier": "pla-tested-reference",
+      "stock_colors": 5,
       "compliance_scope": "PLA RoHS/REACH/MSDS tested (sample NT-PLA-WH; reports via https://novtau.com/technical-documents)"
     },
     {
@@ -471,6 +515,10 @@
       "print_speed_min_mm_s": null,
       "print_speed_max_mm_s": 200,
       "product_url": "https://novtau.com/filaments/pla-glow",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-pla-glow-tds-v1.pdf",
+      "tds_doc_id": "TDS-PLA-GLOW-V1",
+      "compliance_tier": "pla-tested-reference",
+      "stock_colors": 2,
       "compliance_scope": "PLA RoHS/REACH/MSDS tested (sample NT-PLA-WH; reports via https://novtau.com/technical-documents)"
     },
     {
@@ -500,6 +548,10 @@
       "print_speed_min_mm_s": null,
       "print_speed_max_mm_s": 200,
       "product_url": "https://novtau.com/filaments/pla-cf",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-pla-cf-tds-v1.pdf",
+      "tds_doc_id": "TDS-PLA-CF-V1",
+      "compliance_tier": "pla-tested-reference",
+      "stock_colors": 6,
       "compliance_scope": "PLA RoHS/REACH/MSDS tested (sample NT-PLA-WH; reports via https://novtau.com/technical-documents)"
     },
     {
@@ -529,8 +581,11 @@
       "print_speed_min_mm_s": null,
       "print_speed_max_mm_s": 200,
       "product_url": "https://novtau.com/filaments/petg-basic",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-petg-basic-tds-v1.pdf",
+      "tds_doc_id": "TDS-PETG-BASIC-V1",
+      "compliance_tier": "petg-gt106-reference",
+      "stock_colors": 47,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request",
-      "tds_url": "https://novtau.com/downloads/novtau-petg-tds-v1.pdf",
       "mechanical_coa_ref": "GT106",
       "mechanical_reference": {
         "coa_ref": "GT106",
@@ -642,8 +697,11 @@
       "print_speed_min_mm_s": null,
       "print_speed_max_mm_s": 200,
       "product_url": "https://novtau.com/filaments/petg-translucent",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-petg-translucent-tds-v1.pdf",
+      "tds_doc_id": "TDS-PETG-TRANSLUCENT-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 17,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request",
-      "tds_url": "https://novtau.com/downloads/novtau-petg-tds-v1.pdf",
       "mechanical_coa_ref": "GT106"
     },
     {
@@ -673,6 +731,10 @@
       "print_speed_min_mm_s": null,
       "print_speed_max_mm_s": 200,
       "product_url": "https://novtau.com/filaments/petg-cf",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-petg-cf-tds-v1.pdf",
+      "tds_doc_id": "TDS-PETG-CF-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 1,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request"
     },
     {
@@ -702,6 +764,10 @@
       "print_speed_min_mm_s": null,
       "print_speed_max_mm_s": 200,
       "product_url": "https://novtau.com/filaments/abs",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-abs-tds-v1.pdf",
+      "tds_doc_id": "TDS-ABS-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 7,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request"
     },
     {
@@ -731,6 +797,10 @@
       "print_speed_min_mm_s": null,
       "print_speed_max_mm_s": 200,
       "product_url": "https://novtau.com/filaments/asa",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-asa-tds-v1.pdf",
+      "tds_doc_id": "TDS-ASA-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 12,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request"
     },
     {
@@ -760,6 +830,10 @@
       "print_speed_min_mm_s": null,
       "print_speed_max_mm_s": 180,
       "product_url": "https://novtau.com/filaments/abs-gf",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-abs-gf-tds-v1.pdf",
+      "tds_doc_id": "TDS-ABS-GF-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 2,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request"
     },
     {
@@ -789,6 +863,10 @@
       "print_speed_min_mm_s": null,
       "print_speed_max_mm_s": 200,
       "product_url": "https://novtau.com/filaments/asa-cf",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-asa-cf-tds-v1.pdf",
+      "tds_doc_id": "TDS-ASA-CF-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 1,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request"
     },
     {
@@ -818,6 +896,10 @@
       "print_speed_min_mm_s": null,
       "print_speed_max_mm_s": 100,
       "product_url": "https://novtau.com/filaments/tpu-95a-high-flow",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-tpu-95a-high-flow-tds-v1.pdf",
+      "tds_doc_id": "TDS-TPU-95A-HF-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 12,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request"
     },
     {
@@ -847,6 +929,10 @@
       "print_speed_min_mm_s": null,
       "print_speed_max_mm_s": 40,
       "product_url": "https://novtau.com/filaments/tpu-flexible",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-tpu-flexible-tds-v1.pdf",
+      "tds_doc_id": "TDS-TPU-FLEXIBLE-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 12,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request",
       "grade_variants": [
         {
@@ -886,6 +972,10 @@
       "print_speed_min_mm_s": null,
       "print_speed_max_mm_s": 200,
       "product_url": "https://novtau.com/filaments/pc",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-pc-tds-v1.pdf",
+      "tds_doc_id": "TDS-PC-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 3,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request"
     },
     {
@@ -915,6 +1005,10 @@
       "print_speed_min_mm_s": null,
       "print_speed_max_mm_s": 100,
       "product_url": "https://novtau.com/filaments/pa6-cf",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-pa6-cf-tds-v1.pdf",
+      "tds_doc_id": "TDS-PA6-CF-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 1,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request"
     },
     {
@@ -944,6 +1038,10 @@
       "print_speed_min_mm_s": null,
       "print_speed_max_mm_s": 100,
       "product_url": "https://novtau.com/filaments/pet-cf",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-pet-cf-tds-v1.pdf",
+      "tds_doc_id": "TDS-PET-CF-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 1,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request"
     },
     {
@@ -973,6 +1071,10 @@
       "print_speed_min_mm_s": null,
       "print_speed_max_mm_s": 200,
       "product_url": "https://novtau.com/filaments/pla-pearl",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-pla-pearl-tds-v1.pdf",
+      "tds_doc_id": "TDS-PLA-PEARL-V1",
+      "compliance_tier": "pla-tested-reference",
+      "stock_colors": 5,
       "compliance_scope": "PLA RoHS/REACH/MSDS tested (sample NT-PLA-WH; reports via https://novtau.com/technical-documents)"
     },
     {
@@ -1002,6 +1104,10 @@
       "print_speed_min_mm_s": null,
       "print_speed_max_mm_s": 200,
       "product_url": "https://novtau.com/filaments/pla-photochromic",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-pla-photochromic-tds-v1.pdf",
+      "tds_doc_id": "TDS-PLA-PHOTOCHROMIC-V1",
+      "compliance_tier": "pla-tested-reference",
+      "stock_colors": 3,
       "compliance_scope": "PLA RoHS/REACH/MSDS tested (sample NT-PLA-WH; reports via https://novtau.com/technical-documents)"
     },
     {
@@ -1031,6 +1137,10 @@
       "print_speed_min_mm_s": null,
       "print_speed_max_mm_s": 200,
       "product_url": "https://novtau.com/filaments/pla-thermochromic",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-pla-thermochromic-tds-v1.pdf",
+      "tds_doc_id": "TDS-PLA-THERMOCHROMIC-V1",
+      "compliance_tier": "pla-tested-reference",
+      "stock_colors": 3,
       "compliance_scope": "PLA RoHS/REACH/MSDS tested (sample NT-PLA-WH; reports via https://novtau.com/technical-documents)"
     },
     {
@@ -1060,6 +1170,10 @@
       "print_speed_min_mm_s": null,
       "print_speed_max_mm_s": 200,
       "product_url": "https://novtau.com/filaments/pla-matte-multi-color",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-pla-matte-multi-color-tds-v1.pdf",
+      "tds_doc_id": "TDS-PLA-MATTE-MULTI-COLOR-V1",
+      "compliance_tier": "pla-tested-reference",
+      "stock_colors": 5,
       "compliance_scope": "PLA RoHS/REACH/MSDS tested (sample NT-PLA-WH; reports via https://novtau.com/technical-documents)"
     },
     {
@@ -1089,8 +1203,11 @@
       "print_speed_min_mm_s": null,
       "print_speed_max_mm_s": 200,
       "product_url": "https://novtau.com/filaments/petg-multi-color",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-petg-multi-color-tds-v1.pdf",
+      "tds_doc_id": "TDS-PETG-MULTI-COLOR-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 6,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request",
-      "tds_url": "https://novtau.com/downloads/novtau-petg-tds-v1.pdf",
       "mechanical_coa_ref": "GT106"
     },
     {
@@ -1120,8 +1237,11 @@
       "print_speed_min_mm_s": null,
       "print_speed_max_mm_s": 200,
       "product_url": "https://novtau.com/filaments/petg-metal",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-petg-metal-tds-v1.pdf",
+      "tds_doc_id": "TDS-PETG-METAL-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 3,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request",
-      "tds_url": "https://novtau.com/downloads/novtau-petg-tds-v1.pdf",
       "mechanical_coa_ref": "GT106"
     },
     {
@@ -1151,8 +1271,11 @@
       "print_speed_min_mm_s": null,
       "print_speed_max_mm_s": 200,
       "product_url": "https://novtau.com/filaments/petg-sparkle",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-petg-sparkle-tds-v1.pdf",
+      "tds_doc_id": "TDS-PETG-SPARKLE-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 3,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request",
-      "tds_url": "https://novtau.com/downloads/novtau-petg-tds-v1.pdf",
       "mechanical_coa_ref": "GT106"
     },
     {
@@ -1182,8 +1305,11 @@
       "print_speed_min_mm_s": null,
       "print_speed_max_mm_s": 200,
       "product_url": "https://novtau.com/filaments/petg-marble",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-petg-marble-tds-v1.pdf",
+      "tds_doc_id": "TDS-PETG-MARBLE-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 1,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request",
-      "tds_url": "https://novtau.com/downloads/novtau-petg-tds-v1.pdf",
       "mechanical_coa_ref": "GT106"
     },
     {
@@ -1213,6 +1339,10 @@
       "print_speed_min_mm_s": 40,
       "print_speed_max_mm_s": 250,
       "product_url": "https://novtau.com/filaments/pla-lite",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-pla-lite-tds-v1.pdf",
+      "tds_doc_id": "TDS-PLA-LITE-V1",
+      "compliance_tier": "pla-tested-reference",
+      "stock_colors": 16,
       "compliance_scope": "PLA RoHS/REACH/MSDS tested (sample NT-PLA-WH; reports via https://novtau.com/technical-documents)"
     },
     {
@@ -1242,6 +1372,10 @@
       "print_speed_min_mm_s": 60,
       "print_speed_max_mm_s": 500,
       "product_url": "https://novtau.com/filaments/pla-high-speed",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-pla-high-speed-tds-v1.pdf",
+      "tds_doc_id": "TDS-PLA-HIGH-SPEED-V1",
+      "compliance_tier": "pla-tested-reference",
+      "stock_colors": 6,
       "compliance_scope": "PLA RoHS/REACH/MSDS tested (sample NT-PLA-WH; reports via https://novtau.com/technical-documents)"
     },
     {
@@ -1271,6 +1405,10 @@
       "print_speed_min_mm_s": 40,
       "print_speed_max_mm_s": 200,
       "product_url": "https://novtau.com/filaments/pla-chameleon",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-pla-chameleon-tds-v1.pdf",
+      "tds_doc_id": "TDS-PLA-CHAMELEON-V1",
+      "compliance_tier": "pla-tested-reference",
+      "stock_colors": 10,
       "compliance_scope": "PLA RoHS/REACH/MSDS tested (sample NT-PLA-WH; reports via https://novtau.com/technical-documents)"
     },
     {
@@ -1300,6 +1438,10 @@
       "print_speed_min_mm_s": 40,
       "print_speed_max_mm_s": 250,
       "product_url": "https://novtau.com/filaments/sign-letter",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-sign-letter-tds-v1.pdf",
+      "tds_doc_id": "TDS-SIGN-LETTER-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 13,
       "compliance_scope": "PLA RoHS/REACH/MSDS tested (sample NT-PLA-WH; reports via https://novtau.com/technical-documents)"
     },
     {
@@ -1329,8 +1471,11 @@
       "print_speed_min_mm_s": 40,
       "print_speed_max_mm_s": 220,
       "product_url": "https://novtau.com/filaments/petg-matte",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-petg-matte-tds-v1.pdf",
+      "tds_doc_id": "TDS-PETG-MATTE-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 16,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request",
-      "tds_url": "https://novtau.com/downloads/novtau-petg-tds-v1.pdf",
       "mechanical_coa_ref": "GT106"
     },
     {
@@ -1360,8 +1505,11 @@
       "print_speed_min_mm_s": 40,
       "print_speed_max_mm_s": 180,
       "product_url": "https://novtau.com/filaments/petg-glow",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-petg-glow-tds-v1.pdf",
+      "tds_doc_id": "TDS-PETG-GLOW-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 11,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request",
-      "tds_url": "https://novtau.com/downloads/novtau-petg-tds-v1.pdf",
       "mechanical_coa_ref": "GT106"
     },
     {
@@ -1391,6 +1539,10 @@
       "print_speed_min_mm_s": 40,
       "print_speed_max_mm_s": 180,
       "product_url": "https://novtau.com/filaments/petg-ht",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-petg-ht-tds-v1.pdf",
+      "tds_doc_id": "TDS-PETG-HT-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 3,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request"
     },
     {
@@ -1420,6 +1572,10 @@
       "print_speed_min_mm_s": 40,
       "print_speed_max_mm_s": 180,
       "product_url": "https://novtau.com/filaments/abs-cf",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-abs-cf-tds-v1.pdf",
+      "tds_doc_id": "TDS-ABS-CF-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 1,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request"
     },
     {
@@ -1449,6 +1605,10 @@
       "print_speed_min_mm_s": 40,
       "print_speed_max_mm_s": 160,
       "product_url": "https://novtau.com/filaments/asa-gf",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-asa-gf-tds-v1.pdf",
+      "tds_doc_id": "TDS-ASA-GF-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 1,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request"
     },
     {
@@ -1478,6 +1638,10 @@
       "print_speed_min_mm_s": 15,
       "print_speed_max_mm_s": 40,
       "product_url": "https://novtau.com/filaments/tpu-75a",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-tpu-75a-tds-v1.pdf",
+      "tds_doc_id": "TDS-TPU-75A-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 5,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request"
     },
     {
@@ -1507,6 +1671,10 @@
       "print_speed_min_mm_s": 20,
       "print_speed_max_mm_s": 50,
       "product_url": "https://novtau.com/filaments/tpu-80a",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-tpu-80a-tds-v1.pdf",
+      "tds_doc_id": "TDS-TPU-80A-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 4,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request"
     },
     {
@@ -1536,6 +1704,10 @@
       "print_speed_min_mm_s": 25,
       "print_speed_max_mm_s": 60,
       "product_url": "https://novtau.com/filaments/tpu-85a",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-tpu-85a-tds-v1.pdf",
+      "tds_doc_id": "TDS-TPU-85A-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 12,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request"
     },
     {
@@ -1565,6 +1737,10 @@
       "print_speed_min_mm_s": 30,
       "print_speed_max_mm_s": 80,
       "product_url": "https://novtau.com/filaments/tpu-90a",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-tpu-90a-tds-v1.pdf",
+      "tds_doc_id": "TDS-TPU-90A-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 11,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request"
     },
     {
@@ -1594,6 +1770,10 @@
       "print_speed_min_mm_s": 40,
       "print_speed_max_mm_s": 120,
       "product_url": "https://novtau.com/filaments/tpu-98a",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-tpu-98a-tds-v1.pdf",
+      "tds_doc_id": "TDS-TPU-98A-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 1,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request"
     },
     {
@@ -1623,6 +1803,10 @@
       "print_speed_min_mm_s": 40,
       "print_speed_max_mm_s": 120,
       "product_url": "https://novtau.com/filaments/tpu-72d",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-tpu-72d-tds-v1.pdf",
+      "tds_doc_id": "TDS-TPU-72D-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 7,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request"
     },
     {
@@ -1652,6 +1836,10 @@
       "print_speed_min_mm_s": 40,
       "print_speed_max_mm_s": 120,
       "product_url": "https://novtau.com/filaments/tpu-75d",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-tpu-75d-tds-v1.pdf",
+      "tds_doc_id": "TDS-TPU-75D-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 2,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request"
     },
     {
@@ -1681,6 +1869,10 @@
       "print_speed_min_mm_s": 30,
       "print_speed_max_mm_s": 70,
       "product_url": "https://novtau.com/filaments/tpu-silk",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-tpu-silk-tds-v1.pdf",
+      "tds_doc_id": "TDS-TPU-SILK-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 2,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request"
     },
     {
@@ -1710,6 +1902,10 @@
       "print_speed_min_mm_s": 30,
       "print_speed_max_mm_s": 80,
       "product_url": "https://novtau.com/filaments/tpu-multi-color",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-tpu-multi-color-tds-v1.pdf",
+      "tds_doc_id": "TDS-TPU-MULTI-COLOR-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 5,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request"
     },
     {
@@ -1739,6 +1935,10 @@
       "print_speed_min_mm_s": 25,
       "print_speed_max_mm_s": 70,
       "product_url": "https://novtau.com/filaments/tpu-glow",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-tpu-glow-tds-v1.pdf",
+      "tds_doc_id": "TDS-TPU-GLOW-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 7,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request"
     },
     {
@@ -1768,6 +1968,10 @@
       "print_speed_min_mm_s": 25,
       "print_speed_max_mm_s": 60,
       "product_url": "https://novtau.com/filaments/tpu-antibacterial",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-tpu-antibacterial-tds-v1.pdf",
+      "tds_doc_id": "TDS-TPU-ANTIBACTERIAL-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 1,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request"
     },
     {
@@ -1797,6 +2001,10 @@
       "print_speed_min_mm_s": 30,
       "print_speed_max_mm_s": 100,
       "product_url": "https://novtau.com/filaments/peba",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-peba-tds-v1.pdf",
+      "tds_doc_id": "TDS-PEBA-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 7,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request"
     },
     {
@@ -1826,6 +2034,10 @@
       "print_speed_min_mm_s": 40,
       "print_speed_max_mm_s": 160,
       "product_url": "https://novtau.com/filaments/pc-abs",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-pc-abs-tds-v1.pdf",
+      "tds_doc_id": "TDS-PC-ABS-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 1,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request"
     },
     {
@@ -1855,6 +2067,10 @@
       "print_speed_min_mm_s": 30,
       "print_speed_max_mm_s": 120,
       "product_url": "https://novtau.com/filaments/pa6",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-pa6-tds-v1.pdf",
+      "tds_doc_id": "TDS-PA6-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 12,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request"
     },
     {
@@ -1884,6 +2100,10 @@
       "print_speed_min_mm_s": 25,
       "print_speed_max_mm_s": 60,
       "product_url": "https://novtau.com/filaments/pom",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-pom-tds-v1.pdf",
+      "tds_doc_id": "TDS-POM-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 12,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request"
     },
     {
@@ -1913,6 +2133,10 @@
       "print_speed_min_mm_s": 40,
       "print_speed_max_mm_s": 150,
       "product_url": "https://novtau.com/filaments/abs-fr",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-abs-fr-tds-v1.pdf",
+      "tds_doc_id": "TDS-ABS-FR-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 2,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request"
     },
     {
@@ -1942,6 +2166,10 @@
       "print_speed_min_mm_s": 40,
       "print_speed_max_mm_s": 150,
       "product_url": "https://novtau.com/filaments/abs-esd",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-abs-esd-tds-v1.pdf",
+      "tds_doc_id": "TDS-ABS-ESD-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 1,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request"
     },
     {
@@ -1971,8 +2199,11 @@
       "print_speed_min_mm_s": 40,
       "print_speed_max_mm_s": 200,
       "product_url": "https://novtau.com/filaments/petg-chameleon",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-petg-chameleon-tds-v1.pdf",
+      "tds_doc_id": "TDS-PETG-CHAMELEON-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 10,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request",
-      "tds_url": "https://novtau.com/downloads/novtau-petg-tds-v1.pdf",
       "mechanical_coa_ref": "GT106"
     },
     {
@@ -2002,7 +2233,20 @@
       "print_speed_min_mm_s": 40,
       "print_speed_max_mm_s": 150,
       "product_url": "https://novtau.com/filaments/hips",
+      "tds_pdf_url": "https://novtau.com/downloads/novtau-hips-tds-v1.pdf",
+      "tds_doc_id": "TDS-HIPS-V1",
+      "compliance_tier": "batch-coa-on-request",
+      "stock_colors": 12,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request"
     }
-  ]
+  ],
+  "total_stock_colors": 477,
+  "tds_catalog": {
+    "revision": "Rev. 1.0",
+    "generated_at": "2026-12-02T04:42:42Z",
+    "url_pattern": "https://novtau.com/downloads/novtau-<slug>-tds-v1.pdf",
+    "index_url": "https://novtau.com/technical-documents",
+    "total_pdfs": 61,
+    "legacy_alias": "Preserve existing W/public/downloads/novtau-petg-tds-v1.pdf intact alongside canonical novtau-petg-basic-tds-v1.pdf during site integration."
+  }
 }

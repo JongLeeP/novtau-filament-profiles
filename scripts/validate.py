@@ -38,8 +38,23 @@ REQUIRED_JSON_FIELDS = {
     "recommended_print_speed",
     "print_speed_max_mm_s",
     "product_url",
+    "tds_pdf_url",
+    "tds_doc_id",
+    "compliance_tier",
+    "stock_colors",
     "compliance_scope",
 }
+
+EXPECTED_TDS_COUNT = 61
+EXPECTED_STOCK_COLORS = 477
+TDS_URL_PREFIX = "https://novtau.com/downloads/novtau-"
+TDS_URL_SUFFIX = "-tds-v1.pdf"
+
+# Superseded production figures that must never reappear in published docs.
+OBSOLETE_CLAIMS = [
+    (r"1,000\s*(?:tonnes?|tons?)", "obsolete 1,000 tonnes capacity claim"),
+    (r"120\+\s*(?:production\s*)?lines", "obsolete 120+ production lines claim"),
+]
 
 FORBIDDEN_PATTERNS = [
     (r"[A-Za-z]:\\Users\\", "Windows user path"),
@@ -87,6 +102,19 @@ def main() -> None:
         if g["product_url"] != f"https://novtau.com/filaments/{slug}":
             fail(f"Product URL mismatch for {slug}: {g['product_url']}")
 
+        expected_tds = f"{TDS_URL_PREFIX}{slug}{TDS_URL_SUFFIX}"
+        if g["tds_pdf_url"] != expected_tds:
+            fail(f"TDS URL mismatch for {slug}: {g['tds_pdf_url']} != {expected_tds}")
+
+        if not isinstance(g["stock_colors"], int) or isinstance(g["stock_colors"], bool) or g["stock_colors"] < 0:
+            fail(f"stock_colors must be a non-negative integer for {slug}: {g['stock_colors']!r}")
+
+        if g["compliance_tier"] not in {"pla-tested-reference", "petg-gt106-reference", "batch-coa-on-request"}:
+            fail(f"Unknown compliance_tier for {slug}: {g['compliance_tier']!r}")
+
+        if not re.fullmatch(r"TDS-[A-Z0-9-]+-V1", g["tds_doc_id"] or ""):
+            fail(f"Unexpected tds_doc_id for {slug}: {g['tds_doc_id']!r}")
+
         if g["diameter"] != "1.75 mm ± 0.02 mm" or g["diameter_mm"] != 1.75 or g["diameter_tolerance_mm"] != 0.02:
             fail(f"Unexpected diameter spec for {slug}: {g['diameter']}")
 
@@ -110,6 +138,17 @@ def main() -> None:
 
         if slug in {"petg-cf", "petg-ht"} and g.get("mechanical_coa_ref"):
             fail(f"Excluded PETG grade {slug} must not reference GT106 COA")
+
+    # Verify 61/61 TDS coverage and the live stock-color total
+    tds_ok = sum(1 for g in grades if g["tds_pdf_url"].startswith(TDS_URL_PREFIX) and g["tds_pdf_url"].endswith(TDS_URL_SUFFIX))
+    if tds_ok != EXPECTED_TDS_COUNT:
+        fail(f"Expected {EXPECTED_TDS_COUNT}/{EXPECTED_TDS_COUNT} TDS URLs, got {tds_ok}/{EXPECTED_TDS_COUNT}")
+
+    stock_total = sum(g["stock_colors"] for g in grades)
+    if stock_total != EXPECTED_STOCK_COLORS:
+        fail(f"Expected {EXPECTED_STOCK_COLORS} total stock colors, got {stock_total}")
+    if data.get("total_stock_colors") != EXPECTED_STOCK_COLORS:
+        fail(f"total_stock_colors must be {EXPECTED_STOCK_COLORS}, got {data.get('total_stock_colors')!r}")
 
     # Verify PETG Basic has GT106 reference
     petg_basic = json_by_slug.get("petg-basic")
@@ -138,9 +177,11 @@ def main() -> None:
 
     for r in rows:
         g = json_by_slug[r["slug"]]
-        for field in ("family_id", "name", "series", "diameter", "net_weight", "spool_type", "nozzle_temp", "bed_temp", "drying", "recommended_print_speed", "product_url"):
+        for field in ("family_id", "name", "series", "diameter", "net_weight", "spool_type", "nozzle_temp", "bed_temp", "drying", "recommended_print_speed", "product_url", "tds_pdf_url", "tds_doc_id", "compliance_tier"):
             if r[field] != g[field]:
                 fail(f"CSV/JSON mismatch for {r['slug']}.{field}: {r[field]!r} != {g[field]!r}")
+        if r["stock_colors"] != str(g["stock_colors"]):
+            fail(f"CSV/JSON mismatch for {r['slug']}.stock_colors: {r['stock_colors']!r} != {g['stock_colors']!r}")
 
     # Scan all repository text files for local paths or secrets (excluding this validator's own regex definitions)
     for path in sorted(REPO_ROOT.rglob("*")):
@@ -153,10 +194,14 @@ def main() -> None:
         for pat, desc in FORBIDDEN_PATTERNS:
             if re.search(pat, content):
                 fail(f"Forbidden pattern ({desc}) found in {path.relative_to(REPO_ROOT)}")
+        for pat, desc in OBSOLETE_CLAIMS:
+            if re.search(pat, content, re.IGNORECASE):
+                fail(f"Obsolete claim ({desc}) found in {path.relative_to(REPO_ROOT)}")
 
     print(
-        f"[PASS] Validated {len(grades)} NOVTAU filament grades across JSON & CSV "
-        f"(slug parity 61/61, GT106 COA verified, PLA-only compliance verified, 0 local paths/secrets)."
+        f"[PASS] Validated {len(grades)}/{EXPECTED_GRADE_COUNT} NOVTAU filament grades across JSON & CSV "
+        f"(slug parity 61/61, TDS Rev. 1.0 URLs {tds_ok}/{EXPECTED_TDS_COUNT}, {stock_total} stock colors, "
+        f"GT106 COA verified, PLA-only compliance verified, 0 obsolete claims, 0 local paths/secrets)."
     )
 
 
