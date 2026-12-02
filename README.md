@@ -119,7 +119,7 @@ Applies **only** to standard unfilled PETG grades (excludes `petg-cf` and `petg-
 |---|---|---|
 | **Open Filament Database (OFD)** | Merged (PRs #899, #903, #909) | [data/novtau](https://github.com/OpenFilamentCollective/open-filament-database/tree/main/data/novtau) |
 | **SpoolmanDB** | Merged (PRs #508, #530) | [filaments/novtau.json](https://github.com/Donkie/SpoolmanDB/blob/master/filaments/novtau.json) |
-| **OpenPrintTag Material Database** | Submission in progress | [OpenPrintTag/openprinttag-database](https://github.com/OpenPrintTag/openprinttag-database) |
+| **OpenPrintTag Material Database** | Open PR (brand + 26 core materials) | [OpenPrintTag/openprinttag-database#384](https://github.com/OpenPrintTag/openprinttag-database/pull/384) |
 | **OrcaSlicer** | Open PR (labeled `profile`) | [OrcaSlicer/OrcaSlicer#17509](https://github.com/OrcaSlicer/OrcaSlicer/pull/17509) |
 | **Bambu Studio** | Open PR | [bambulab/BambuStudio#13121](https://github.com/bambulab/BambuStudio/pull/13121) |
 
