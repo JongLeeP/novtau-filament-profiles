@@ -3,11 +3,12 @@
 Official machine-readable specification dataset and slicer reference for **NOVTAU** (`Novtau Technology Co., Ltd.`) 3D printing filaments.
 
 - **Website:** https://novtau.com
+- **Slicer Profile Center (61-Grade Packs):** https://novtau.com/slicer-profiles
 - **Technical Documents & Compliance Reports (Rev. 1.0 TDS, 61/61 grades live):** https://novtau.com/technical-documents
+- **Filament Selector & Comparison Guides:** https://novtau.com/filament-selector · https://novtau.com/compare
 - **Per-Grade TDS PDF Pattern:** `https://novtau.com/downloads/novtau-<slug>-tds-v1.pdf` (full 61-grade index table below)
 - **Legacy PETG GT106 PDF:** https://novtau.com/downloads/novtau-petg-tds-v1.pdf
 - **Contact:** sales@novtau.com
-- **Manufacturing Location:** Qiuchang Industrial Park, Huiyang District, Huizhou, Guangdong, China
 
 > **Data Qualification Notice**
 > All published process parameters and material figures are **Typical values** for reference; batch test data is available on request. Standard catalog spools are **1.75 mm ± 0.02 mm**, **1 kg net weight**, shipped **vacuum-sealed with desiccant**. Unverified properties (such as unmeasured per-grade density, spool tare weight, or unmeasured mechanical values) are intentionally omitted rather than estimated.
@@ -16,11 +17,38 @@ Official machine-readable specification dataset and slicer reference for **NOVTA
 
 ## Repository Contents
 
-| File | Description |
+| File / Directory | Description |
 |---|---|
+| [`prusaslicer/novtau-prusaslicer-filaments.ini`](prusaslicer/novtau-prusaslicer-filaments.ini) | Standalone PrusaSlicer 2.8.0+ INI presets for 7 core NOVTAU grades (`PLA Basic`, `PLA Tough+`, `PLA Matte`, `PETG Basic`, `PETG-HT`, `ASA`, `TPU 95A`), aligned with `prusa3d/PrusaSlicer-settings-non-prusa-fff#38`. |
+| [`cura/`](cura/) | Standalone UltiMaker Cura `.xml.fdm_material` profiles (validated against `fdmmaterial.xsd`) for the 7 core NOVTAU grades, aligned with `Ultimaker/fdm_materials#384`. |
 | [`data/novtau-grades.json`](data/novtau-grades.json) | Complete machine-readable JSON covering all **61** published NOVTAU filament grades, process windows, product URLs, PETG GT106 COA mechanical reference, and PLA compliance test metadata. |
 | [`data/novtau-grades.csv`](data/novtau-grades.csv) | Flat UTF-8 CSV table with 1-to-1 parity across all 61 grades for spreadsheets, ERP/MES import, print-farm indexing, and automated tooling. |
 | [`scripts/validate.py`](scripts/validate.py) | Standalone verification script checking JSON/CSV integrity, 61-slug parity, temperature range sanity, compliance scope wording, TDS URL coverage (61/61), stock-color totals, and absence of local paths or credentials. |
+
+---
+
+## Slicer Support Matrix (All 4 Major Slicers)
+
+Download ready-to-import profiles for **OrcaSlicer**, **Bambu Studio**, **PrusaSlicer**, and **UltiMaker Cura** directly from this repository or the [NOVTAU Slicer Profile Center](https://novtau.com/slicer-profiles):
+
+| Slicer | Coverage | Direct Source / Import | Upstream PR |
+|---|---|---|---|
+| **OrcaSlicer** | 61 grades (full catalog) | [Download pack at novtau.com/slicer-profiles](https://novtau.com/slicer-profiles) | [OrcaSlicer/OrcaSlicer#17509](https://github.com/OrcaSlicer/OrcaSlicer/pull/17509) |
+| **Bambu Studio** | 61 grades (full catalog) | [Download pack at novtau.com/slicer-profiles](https://novtau.com/slicer-profiles) | [bambulab/BambuStudio#13121](https://github.com/bambulab/BambuStudio/pull/13121) |
+| **PrusaSlicer (2.8.0+)** | 7 core grades (`PLA`, `PETG`, `ASA`, `TPU 95A`) | [`prusaslicer/novtau-prusaslicer-filaments.ini`](prusaslicer/novtau-prusaslicer-filaments.ini) | [prusa3d/PrusaSlicer-settings-non-prusa-fff#38](https://github.com/prusa3d/PrusaSlicer-settings-non-prusa-fff/pull/38) |
+| **UltiMaker Cura** | 7 core grades (`.xml.fdm_material`) | [`cura/`](cura/) (`NOVTAU_*.xml.fdm_material`) | [Ultimaker/fdm_materials#384](https://github.com/Ultimaker/fdm_materials/pull/384) |
+
+### Core 7 Slicer-Synced Grades (Typical Starting Baseline)
+
+| Grade | Cura Material File | PrusaSlicer Preset | Nozzle | Bed | Density | TDS |
+|---|---|---|---|---|---|---|
+| PLA Basic | [`NOVTAU_PLA_Basic_Black.xml.fdm_material`](cura/NOVTAU_PLA_Basic_Black.xml.fdm_material) | `NOVTAU PLA Basic` | 220 °C | 55 °C | 1.24 g/cm³ | [PDF](https://novtau.com/downloads/novtau-pla-basic-tds-v1.pdf) |
+| PLA Tough+ | [`NOVTAU_PLA_Tough_Plus_Black.xml.fdm_material`](cura/NOVTAU_PLA_Tough_Plus_Black.xml.fdm_material) | `NOVTAU PLA Tough+` | 210 °C | 55 °C | 1.24 g/cm³ | [PDF](https://novtau.com/downloads/novtau-pla-tough-plus-tds-v1.pdf) |
+| PLA Matte | [`NOVTAU_PLA_Matte_Black.xml.fdm_material`](cura/NOVTAU_PLA_Matte_Black.xml.fdm_material) | `NOVTAU PLA Matte` | 210 °C | 55 °C | 1.24 g/cm³ | [PDF](https://novtau.com/downloads/novtau-pla-matte-tds-v1.pdf) |
+| PETG Basic | [`NOVTAU_PETG_Basic_Black.xml.fdm_material`](cura/NOVTAU_PETG_Basic_Black.xml.fdm_material) | `NOVTAU PETG Basic` | 255 °C | 70 °C | 1.27 g/cm³ | [PDF](https://novtau.com/downloads/novtau-petg-basic-tds-v1.pdf) |
+| PETG HT | [`NOVTAU_PETG_HT_Black.xml.fdm_material`](cura/NOVTAU_PETG_HT_Black.xml.fdm_material) | `NOVTAU PETG-HT` | 260 °C | 90 °C | 1.27 g/cm³ | [PDF](https://novtau.com/downloads/novtau-petg-ht-tds-v1.pdf) |
+| ASA | [`NOVTAU_ASA_Black.xml.fdm_material`](cura/NOVTAU_ASA_Black.xml.fdm_material) | `NOVTAU ASA` | 245 °C | 85 °C | 1.04 g/cm³ | [PDF](https://novtau.com/downloads/novtau-asa-tds-v1.pdf) |
+| TPU 95A High-Flow | [`NOVTAU_TPU_95A_Black.xml.fdm_material`](cura/NOVTAU_TPU_95A_Black.xml.fdm_material) | `NOVTAU TPU 95A` | 215 °C | 35 °C | 1.24 g/cm³ | [PDF](https://novtau.com/downloads/novtau-tpu-95a-high-flow-tds-v1.pdf) |
 
 ---
 
@@ -103,7 +131,7 @@ Applies **only** to standard unfilled PETG grades (excludes `petg-cf` and `petg-
 ### 2. Compliance Testing (PLA RoHS / REACH / MSDS Only)
 
 - **Scope:** **PLA only** (tested sample: `PLA NT-PLA-WH`). Compliance status is reported as **tested** (not "certified"). Documentation for non-PLA grades is available on request via https://novtau.com/technical-documents.
-- **Testing Laboratory:** Soar Testing Certification (GuangDong) Co., Ltd.
+- **Testing Laboratory:** Soar Testing Certification Co., Ltd.
 - **Test Date:** 2026-05-28
 
 | Standard | Result | Report Number | Scope |
@@ -111,8 +139,6 @@ Applies **only** to standard unfilled PETG grades (excludes `petg-cf` and `petg-
 | RoHS 2011/65/EU + (EU)2015/863 | PASS (tested) | `S260525013001-1` | PLA only |
 | REACH SVHC (253 substances) | Not detected / PASS (tested) | `S260525014001-1` | PLA only |
 | MSDS (EC 1272/2008 / GHS) | Non-hazardous | `S260525015001-1` | PLA only |
-
----
 
 ---
 
@@ -206,9 +232,27 @@ Published, indexable engineering guides backing the parameters in this dataset:
 | [PA6-CF vs PET-CF — Industrial Drying & Process Windows](https://novtau.com/resources/guides/pa6-cf-vs-pet-cf-industrial-drying-guide) | Moisture uptake, drying profiles, and nozzle/bed settings for CF-filled nylon and PET |
 | [PLA Tough+ vs PLA High-Speed — Print Farm Throughput](https://novtau.com/resources/guides/pla-tough-plus-vs-pla-high-speed-print-farm-guide) | Impact performance vs flow-limited throughput trade-offs at farm scale |
 
-### Calibration Swatch Kit (Live on Thingiverse)
+### Calibration Assets & 3D Model Hubs
 
-- **Calibration swatch kit:** https://www.thingiverse.com/thing:7444494 — printable swatch/step-gauge set for verifying flow, tolerance, and surface finish against the specs in [`data/novtau-grades.csv`](data/novtau-grades.csv).
+- **Thingiverse (Calibration Swatch & Step-Gauge Kit):** https://www.thingiverse.com/thing:7449828 · https://www.thingiverse.com/thing:7444494
+- **Thangs (Calibration Model):** https://thangs.com/m/1678140 ([NOVTAU Designer Profile](https://thangs.com/designer/NOVTAU))
+- **MakerWorld:** https://makerworld.com/en/@NOVTAU
+- **Printables:** https://www.printables.com/@NOVTAU_5663056
+
+---
+
+## Official Tools & Open-Data Mirrors
+
+| Resource | Link |
+|---|---|
+| **Slicer Profile Center** | https://novtau.com/slicer-profiles |
+| **Technical Documents (Rev. 1.0 TDS)** | https://novtau.com/technical-documents |
+| **Filament Selector** | https://novtau.com/filament-selector |
+| **Material & Print-Farm Comparisons** | https://novtau.com/compare |
+| **Hugging Face Dataset** | https://huggingface.co/datasets/NOVTAU/novtau-filament-specs |
+| **Kaggle Dataset (61 Grades)** | https://www.kaggle.com/datasets/novtaufilament/3d-printing-filament-material-specs-61-grades |
+| **Zenodo Permanent DOI** | https://doi.org/10.5281/zenodo.24856433 |
+| **Open Spec Dataset (GitHub)** | https://github.com/JongLeeP/novtau-filament-specs |
 
 ---
 
@@ -217,7 +261,7 @@ Published, indexable engineering guides backing the parameters in this dataset:
 | Item | Value |
 |---|---|
 | Monthly capacity | **600+ tonnes/month** |
-| Production lines | **70+ lines**, continuously expanding |
+| Production lines | **70+ lines** |
 | Factory area | **10,000+ m²** |
 | Filament diameter | **1.75 mm ± 0.02 mm** |
 | Trade terms | **EXW / FOB / CIF / DAP / DDP** |
@@ -228,12 +272,14 @@ Published, indexable engineering guides backing the parameters in this dataset:
 
 | Project | Status | Reference |
 |---|---|---|
-| **Open Filament Database (OFD)** | Merged (PRs #899, #903, #909) | [data/novtau](https://github.com/OpenFilamentCollective/open-filament-database/tree/main/data/novtau) |
-| **SpoolmanDB** | Merged (PRs #508, #530) | [filaments/novtau.json](https://github.com/Donkie/SpoolmanDB/blob/master/filaments/novtau.json) |
-| **OpenPrintTag Material Database** | Open PR (brand + 26 core materials) | [OpenPrintTag/openprinttag-database#384](https://github.com/OpenPrintTag/openprinttag-database/pull/384) |
+| **Open Filament Database (OFD)** | Merged (PRs #903, #909, #974) | [data/novtau](https://github.com/OpenFilamentCollective/open-filament-database/tree/main/data/novtau) |
+| **SpoolmanDB** | Merged (PRs #508, #530) · Open (#555) | [filaments/novtau.json](https://github.com/Donkie/SpoolmanDB/blob/master/filaments/novtau.json) |
+| **OpenPrintTag Material Database** | Merged (brand + 26 core materials) | [OpenPrintTag/openprinttag-database#384](https://github.com/OpenPrintTag/openprinttag-database/pull/384) |
+| **3D Filament Profiles** | Merged (brand logos) | [MarksMakerSpace/filament-profiles#886](https://github.com/MarksMakerSpace/filament-profiles/pull/886) |
 | **OrcaSlicer** | Open PR (labeled `profile`) | [OrcaSlicer/OrcaSlicer#17509](https://github.com/OrcaSlicer/OrcaSlicer/pull/17509) |
 | **Bambu Studio** | Open PR | [bambulab/BambuStudio#13121](https://github.com/bambulab/BambuStudio/pull/13121) |
-| **Thingiverse** | Live calibration swatch kit | [thing:7444494](https://www.thingiverse.com/thing:7444494) |
+| **PrusaSlicer** | Open PR (7 core templates) | [prusa3d/PrusaSlicer-settings-non-prusa-fff#38](https://github.com/prusa3d/PrusaSlicer-settings-non-prusa-fff/pull/38) |
+| **UltiMaker Cura (`fdm_materials`)** | Open PR (7 core materials) | [Ultimaker/fdm_materials#384](https://github.com/Ultimaker/fdm_materials/pull/384) |
 
 ---
 
