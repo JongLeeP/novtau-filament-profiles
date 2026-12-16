@@ -19,6 +19,7 @@ Official machine-readable specification dataset and slicer reference for **NOVTA
 
 | File / Directory | Description |
 |---|---|
+| [`orcaslicer/`](orcaslicer/) | Standalone OrcaSlicer & Bambu Studio `.json` user filament presets for 8 core NOVTAU grades (`PLA Basic`, `PLA Matte`, `PLA Tough+`, `PETG Basic`, `PETG HT`, `ASA`, `TPU 95A High-Flow`, `PA6-CF`) targeting Bambu Lab printers (A1 mini / A1 / P1P / P1S / X1 / X1C / X1E / H2D), aligned with `OrcaSlicer/OrcaSlicer#17509` and `bambulab/BambuStudio#13121`. |
 | [`prusaslicer/novtau-prusaslicer-filaments.ini`](prusaslicer/novtau-prusaslicer-filaments.ini) | Standalone PrusaSlicer 2.8.0+ INI presets for 7 core NOVTAU grades (`PLA Basic`, `PLA Tough+`, `PLA Matte`, `PETG Basic`, `PETG-HT`, `ASA`, `TPU 95A`), aligned with `prusa3d/PrusaSlicer-settings-non-prusa-fff#38`. |
 | [`cura/`](cura/) | Standalone UltiMaker Cura `.xml.fdm_material` profiles (validated against `fdmmaterial.xsd`) for the 7 core NOVTAU grades, aligned with `Ultimaker/fdm_materials#384`. |
 | [`data/novtau-grades.json`](data/novtau-grades.json) | Complete machine-readable JSON covering all **61** published NOVTAU filament grades, process windows, product URLs, PETG GT106 COA mechanical reference, and PLA compliance test metadata. |
@@ -33,22 +34,23 @@ Download ready-to-import profiles for **OrcaSlicer**, **Bambu Studio**, **PrusaS
 
 | Slicer | Coverage | Direct Source / Import | Upstream PR |
 |---|---|---|---|
-| **OrcaSlicer** | 61 grades (full catalog) | [Download pack at novtau.com/slicer-profiles](https://novtau.com/slicer-profiles) | [OrcaSlicer/OrcaSlicer#17509](https://github.com/OrcaSlicer/OrcaSlicer/pull/17509) |
-| **Bambu Studio** | 61 grades (full catalog) | [Download pack at novtau.com/slicer-profiles](https://novtau.com/slicer-profiles) | [bambulab/BambuStudio#13121](https://github.com/bambulab/BambuStudio/pull/13121) |
+| **OrcaSlicer** | 8 standalone JSONs here + 61-grade pack | [`orcaslicer/`](orcaslicer/) · [61-grade pack](https://novtau.com/slicer-profiles) | [OrcaSlicer/OrcaSlicer#17509](https://github.com/OrcaSlicer/OrcaSlicer/pull/17509) |
+| **Bambu Studio** | 8 standalone JSONs here + 61-grade pack | [`orcaslicer/`](orcaslicer/) · [61-grade pack](https://novtau.com/slicer-profiles) | [bambulab/BambuStudio#13121](https://github.com/bambulab/BambuStudio/pull/13121) |
 | **PrusaSlicer (2.8.0+)** | 7 core grades (`PLA`, `PETG`, `ASA`, `TPU 95A`) | [`prusaslicer/novtau-prusaslicer-filaments.ini`](prusaslicer/novtau-prusaslicer-filaments.ini) | [prusa3d/PrusaSlicer-settings-non-prusa-fff#38](https://github.com/prusa3d/PrusaSlicer-settings-non-prusa-fff/pull/38) |
 | **UltiMaker Cura** | 7 core grades (`.xml.fdm_material`) | [`cura/`](cura/) (`NOVTAU_*.xml.fdm_material`) | [Ultimaker/fdm_materials#384](https://github.com/Ultimaker/fdm_materials/pull/384) |
 
-### Core 7 Slicer-Synced Grades (Typical Starting Baseline)
+### Core Slicer-Synced Grades (Typical Starting Baseline)
 
-| Grade | Cura Material File | PrusaSlicer Preset | Nozzle | Bed | Density | TDS |
-|---|---|---|---|---|---|---|
-| PLA Basic | [`NOVTAU_PLA_Basic_Black.xml.fdm_material`](cura/NOVTAU_PLA_Basic_Black.xml.fdm_material) | `NOVTAU PLA Basic` | 220 °C | 55 °C | 1.24 g/cm³ | [PDF](https://novtau.com/downloads/novtau-pla-basic-tds-v1.pdf) |
-| PLA Tough+ | [`NOVTAU_PLA_Tough_Plus_Black.xml.fdm_material`](cura/NOVTAU_PLA_Tough_Plus_Black.xml.fdm_material) | `NOVTAU PLA Tough+` | 210 °C | 55 °C | 1.24 g/cm³ | [PDF](https://novtau.com/downloads/novtau-pla-tough-plus-tds-v1.pdf) |
-| PLA Matte | [`NOVTAU_PLA_Matte_Black.xml.fdm_material`](cura/NOVTAU_PLA_Matte_Black.xml.fdm_material) | `NOVTAU PLA Matte` | 210 °C | 55 °C | 1.24 g/cm³ | [PDF](https://novtau.com/downloads/novtau-pla-matte-tds-v1.pdf) |
-| PETG Basic | [`NOVTAU_PETG_Basic_Black.xml.fdm_material`](cura/NOVTAU_PETG_Basic_Black.xml.fdm_material) | `NOVTAU PETG Basic` | 255 °C | 70 °C | 1.27 g/cm³ | [PDF](https://novtau.com/downloads/novtau-petg-basic-tds-v1.pdf) |
-| PETG HT | [`NOVTAU_PETG_HT_Black.xml.fdm_material`](cura/NOVTAU_PETG_HT_Black.xml.fdm_material) | `NOVTAU PETG-HT` | 260 °C | 90 °C | 1.27 g/cm³ | [PDF](https://novtau.com/downloads/novtau-petg-ht-tds-v1.pdf) |
-| ASA | [`NOVTAU_ASA_Black.xml.fdm_material`](cura/NOVTAU_ASA_Black.xml.fdm_material) | `NOVTAU ASA` | 245 °C | 85 °C | 1.04 g/cm³ | [PDF](https://novtau.com/downloads/novtau-asa-tds-v1.pdf) |
-| TPU 95A High-Flow | [`NOVTAU_TPU_95A_Black.xml.fdm_material`](cura/NOVTAU_TPU_95A_Black.xml.fdm_material) | `NOVTAU TPU 95A` | 215 °C | 35 °C | 1.24 g/cm³ | [PDF](https://novtau.com/downloads/novtau-tpu-95a-high-flow-tds-v1.pdf) |
+| Grade | OrcaSlicer / Bambu Studio JSON | Cura Material File | PrusaSlicer Preset | Nozzle | Bed | Density | TDS |
+|---|---|---|---|---|---|---|---|
+| PLA Basic | [`NOVTAU PLA Basic.json`](orcaslicer/NOVTAU%20PLA%20Basic.json) | [`NOVTAU_PLA_Basic_Black.xml.fdm_material`](cura/NOVTAU_PLA_Basic_Black.xml.fdm_material) | `NOVTAU PLA Basic` | 220 °C | 55 °C | 1.24 g/cm³ | [PDF](https://novtau.com/downloads/novtau-pla-basic-tds-v1.pdf) |
+| PLA Tough+ | [`NOVTAU PLA Tough+.json`](orcaslicer/NOVTAU%20PLA%20Tough%2B.json) | [`NOVTAU_PLA_Tough_Plus_Black.xml.fdm_material`](cura/NOVTAU_PLA_Tough_Plus_Black.xml.fdm_material) | `NOVTAU PLA Tough+` | 210 °C | 55 °C | 1.24 g/cm³ | [PDF](https://novtau.com/downloads/novtau-pla-tough-plus-tds-v1.pdf) |
+| PLA Matte | [`NOVTAU PLA Matte.json`](orcaslicer/NOVTAU%20PLA%20Matte.json) | [`NOVTAU_PLA_Matte_Black.xml.fdm_material`](cura/NOVTAU_PLA_Matte_Black.xml.fdm_material) | `NOVTAU PLA Matte` | 210 °C | 55 °C | 1.24 g/cm³ | [PDF](https://novtau.com/downloads/novtau-pla-matte-tds-v1.pdf) |
+| PETG Basic | [`NOVTAU PETG Basic.json`](orcaslicer/NOVTAU%20PETG%20Basic.json) | [`NOVTAU_PETG_Basic_Black.xml.fdm_material`](cura/NOVTAU_PETG_Basic_Black.xml.fdm_material) | `NOVTAU PETG Basic` | 255 °C | 70 °C | 1.27 g/cm³ | [PDF](https://novtau.com/downloads/novtau-petg-basic-tds-v1.pdf) |
+| PETG HT | [`NOVTAU PETG HT.json`](orcaslicer/NOVTAU%20PETG%20HT.json) | [`NOVTAU_PETG_HT_Black.xml.fdm_material`](cura/NOVTAU_PETG_HT_Black.xml.fdm_material) | `NOVTAU PETG-HT` | 260 °C | 90 °C | 1.27 g/cm³ | [PDF](https://novtau.com/downloads/novtau-petg-ht-tds-v1.pdf) |
+| ASA | [`NOVTAU ASA.json`](orcaslicer/NOVTAU%20ASA.json) | [`NOVTAU_ASA_Black.xml.fdm_material`](cura/NOVTAU_ASA_Black.xml.fdm_material) | `NOVTAU ASA` | 245 °C | 85 °C | 1.04 g/cm³ | [PDF](https://novtau.com/downloads/novtau-asa-tds-v1.pdf) |
+| TPU 95A High-Flow | [`NOVTAU TPU 95A High-Flow.json`](orcaslicer/NOVTAU%20TPU%2095A%20High-Flow.json) | [`NOVTAU_TPU_95A_Black.xml.fdm_material`](cura/NOVTAU_TPU_95A_Black.xml.fdm_material) | `NOVTAU TPU 95A` | 215 °C | 35 °C | 1.24 g/cm³ | [PDF](https://novtau.com/downloads/novtau-tpu-95a-high-flow-tds-v1.pdf) |
+| PA6-CF | [`NOVTAU PA6-CF.json`](orcaslicer/NOVTAU%20PA6-CF.json) | — | — | 290 °C | 45 °C | 1.20 g/cm³ | [PDF](https://novtau.com/downloads/novtau-pa6-cf-tds-v1.pdf) |
 
 ---
 
