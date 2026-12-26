@@ -34,7 +34,7 @@ Download ready-to-import profiles for **OrcaSlicer**, **Bambu Studio**, **PrusaS
 
 | Slicer | Coverage | Direct Source / Import | Upstream PR |
 |---|---|---|---|
-| **OrcaSlicer** | 8 standalone JSONs here + 61-grade pack | [`orcaslicer/`](orcaslicer/) · [61-grade pack](https://novtau.com/slicer-profiles) | [OrcaSlicer/OrcaSlicer#17509](https://github.com/OrcaSlicer/OrcaSlicer/pull/17509) |
+| **OrcaSlicer** | 8 standalone JSONs here + 61-grade pack | [`orcaslicer/`](orcaslicer/) · [61-grade pack](https://novtau.com/slicer-profiles) | Merged [#17509](https://github.com/OrcaSlicer/OrcaSlicer/pull/17509) · Open [#18495](https://github.com/OrcaSlicer/OrcaSlicer/pull/18495) |
 | **Bambu Studio** | 8 standalone JSONs here + 61-grade pack | [`orcaslicer/`](orcaslicer/) · [61-grade pack](https://novtau.com/slicer-profiles) | [bambulab/BambuStudio#13121](https://github.com/bambulab/BambuStudio/pull/13121) |
 | **PrusaSlicer (2.8.0+)** | 7 core grades (`PLA`, `PETG`, `ASA`, `TPU 95A`) | [`prusaslicer/novtau-prusaslicer-filaments.ini`](prusaslicer/novtau-prusaslicer-filaments.ini) | [prusa3d/PrusaSlicer-settings-non-prusa-fff#38](https://github.com/prusa3d/PrusaSlicer-settings-non-prusa-fff/pull/38) |
 | **UltiMaker Cura** | 7 core grades (`.xml.fdm_material`) | [`cura/`](cura/) (`NOVTAU_*.xml.fdm_material`) | [Ultimaker/fdm_materials#384](https://github.com/Ultimaker/fdm_materials/pull/384) |
@@ -50,7 +50,7 @@ Download ready-to-import profiles for **OrcaSlicer**, **Bambu Studio**, **PrusaS
 | PETG HT | [`NOVTAU PETG HT.json`](orcaslicer/NOVTAU%20PETG%20HT.json) | [`NOVTAU_PETG_HT_Black.xml.fdm_material`](cura/NOVTAU_PETG_HT_Black.xml.fdm_material) | `NOVTAU PETG-HT` | 260 °C | 90 °C | 1.27 g/cm³ | [PDF](https://novtau.com/downloads/novtau-petg-ht-tds-v1.pdf) |
 | ASA | [`NOVTAU ASA.json`](orcaslicer/NOVTAU%20ASA.json) | [`NOVTAU_ASA_Black.xml.fdm_material`](cura/NOVTAU_ASA_Black.xml.fdm_material) | `NOVTAU ASA` | 245 °C | 85 °C | 1.04 g/cm³ | [PDF](https://novtau.com/downloads/novtau-asa-tds-v1.pdf) |
 | TPU 95A High-Flow | [`NOVTAU TPU 95A High-Flow.json`](orcaslicer/NOVTAU%20TPU%2095A%20High-Flow.json) | [`NOVTAU_TPU_95A_Black.xml.fdm_material`](cura/NOVTAU_TPU_95A_Black.xml.fdm_material) | `NOVTAU TPU 95A` | 215 °C | 35 °C | 1.24 g/cm³ | [PDF](https://novtau.com/downloads/novtau-tpu-95a-high-flow-tds-v1.pdf) |
-| PA6-CF | [`NOVTAU PA6-CF.json`](orcaslicer/NOVTAU%20PA6-CF.json) | — | — | 290 °C | 45 °C | 1.20 g/cm³ | [PDF](https://novtau.com/downloads/novtau-pa6-cf-tds-v1.pdf) |
+| PA6-CF | [`NOVTAU PA6-CF.json`](orcaslicer/NOVTAU%20PA6-CF.json) | n/a | n/a | 290 °C | 45 °C | 1.20 g/cm³ | [PDF](https://novtau.com/downloads/novtau-pa6-cf-tds-v1.pdf) |
 
 ---
 
@@ -100,7 +100,7 @@ Full 61-grade process parameters are in [`data/novtau-grades.csv`](data/novtau-g
 
 ## Verified Mechanical & Compliance Reference Data
 
-### 1. Standard Unfilled PETG — Internal Technical COA (`GT106`, 2025-09-30)
+### 1. Standard Unfilled PETG: Internal Technical COA (`GT106`, 2025-09-30)
 
 Applies **only** to standard unfilled PETG grades (excludes `petg-cf` and `petg-ht`). Full 1-page PDF: [novtau-petg-tds-v1.pdf](https://novtau.com/downloads/novtau-petg-tds-v1.pdf).
 
@@ -132,7 +132,7 @@ Applies **only** to standard unfilled PETG grades (excludes `petg-cf` and `petg-
 
 ### 2. Compliance Testing (PLA RoHS / REACH / MSDS Only)
 
-- **Scope:** **PLA only** (tested sample: `PLA NT-PLA-WH`). Compliance status is reported as **tested** (not "certified"). Documentation for non-PLA grades is available on request via https://novtau.com/technical-documents.
+- **Scope:** **PLA only** (tested sample: `PLA NT-PLA-WH`). Compliance status is reported as **tested** (laboratory test report only). Documentation for non-PLA grades is available on request via https://novtau.com/technical-documents.
 - **Testing Laboratory:** Soar Testing Certification Co., Ltd.
 - **Test Date:** 2026-05-28
 
@@ -144,7 +144,7 @@ Applies **only** to standard unfilled PETG grades (excludes `petg-cf` and `petg-
 
 ---
 
-## Live Technical Documentation — Rev. 1.0 TDS, 61 of 61 Grades
+## Live Technical Documentation: Rev. 1.0 TDS, 61 of 61 Grades
 
 Every published grade now ships its own single-page **Rev. 1.0 Technical Data Sheet** as a public PDF. The machine-readable source of truth is [`data/novtau-grades.json`](data/novtau-grades.json) → `grades[].tds_pdf_url`.
 
@@ -229,10 +229,10 @@ Published, indexable engineering guides backing the parameters in this dataset:
 
 | Guide | Focus |
 |---|---|
-| [PETG HT vs PETG vs ABS — High-Temperature Selection](https://novtau.com/resources/guides/petg-ht-vs-petg-vs-abs-high-temp-guide) | Heat resistance, warp control, and enclosure requirements for warm-environment parts |
+| [PETG HT vs PETG vs ABS: High-Temperature Selection](https://novtau.com/resources/guides/petg-ht-vs-petg-vs-abs-high-temp-guide) | Heat resistance, warp control, and enclosure requirements for warm-environment parts |
 | [3 kg / 5 kg Large Spools for Print Farms](https://novtau.com/resources/guides/3kg-5kg-large-spool-print-farm-guide) | Spool handling, dryer fitment, and changeover economics for continuous farm production |
-| [PA6-CF vs PET-CF — Industrial Drying & Process Windows](https://novtau.com/resources/guides/pa6-cf-vs-pet-cf-industrial-drying-guide) | Moisture uptake, drying profiles, and nozzle/bed settings for CF-filled nylon and PET |
-| [PLA Tough+ vs PLA High-Speed — Print Farm Throughput](https://novtau.com/resources/guides/pla-tough-plus-vs-pla-high-speed-print-farm-guide) | Impact performance vs flow-limited throughput trade-offs at farm scale |
+| [PA6-CF vs PET-CF: Industrial Drying & Process Windows](https://novtau.com/resources/guides/pa6-cf-vs-pet-cf-industrial-drying-guide) | Moisture uptake, drying profiles, and nozzle/bed settings for CF-filled nylon and PET |
+| [PLA Tough+ vs PLA High-Speed: Print Farm Throughput](https://novtau.com/resources/guides/pla-tough-plus-vs-pla-high-speed-print-farm-guide) | Impact performance vs flow-limited throughput trade-offs at farm scale |
 
 ### Calibration Assets & 3D Model Hubs
 
@@ -251,6 +251,13 @@ Published, indexable engineering guides backing the parameters in this dataset:
 | **Technical Documents (Rev. 1.0 TDS)** | https://novtau.com/technical-documents |
 | **Filament Selector** | https://novtau.com/filament-selector |
 | **Material & Print-Farm Comparisons** | https://novtau.com/compare |
+| **TPU Shore Hardness Selector** | https://novtau.com/tpu-selector |
+| **Spool & AMS Compatibility Checker** | https://novtau.com/spool-ams-compatibility |
+| **Filament Drying Calculator (61 Grades)** | https://novtau.com/filament-drying-calculator |
+| **Tolerance & Compliance Checker (±0.02 mm)** | https://novtau.com/filament-tolerance-compliance-checker |
+| **Filament Weight-to-Length Calculator** | https://novtau.com/filament-weight-length-calculator |
+| **Print-Farm Filament Cost Calculator** | https://novtau.com/filament-cost-calculator |
+| **Export Carton & Freight CBM Calculator** | https://novtau.com/export-carton-calculator |
 | **Hugging Face Dataset** | https://huggingface.co/datasets/NOVTAU/novtau-filament-specs |
 | **Kaggle Dataset (61 Grades)** | https://www.kaggle.com/datasets/novtaufilament/3d-printing-filament-material-specs-61-grades |
 | **Zenodo Permanent DOI** | https://doi.org/10.5281/zenodo.24856433 |
@@ -262,11 +269,13 @@ Published, indexable engineering guides backing the parameters in this dataset:
 
 | Item | Value |
 |---|---|
-| Monthly capacity | **600+ tonnes/month** |
-| Production lines | **70+ lines** |
-| Factory area | **10,000+ m²** |
-| Filament diameter | **1.75 mm ± 0.02 mm** |
-| Trade terms | **EXW / FOB / CIF / DAP / DDP** |
+| Monthly capacity | **1,000+ metric tons/month** |
+| Production lines | **120+ extrusion lines (expanding)** |
+| Factory area & team | **10,000+ m²** · **100+ staff** (operating since 2020) |
+| Filament diameter | **1.75 mm ± 0.02 mm** (dual-axis inline laser gauging) |
+| Wholesale & OEM MOQ | **100 mixed spools** stock (3–7 business days) · **500 spools** private-label OEM (15–30 business days) |
+| Custom Pantone / RAL | From **200 spools/color**, no color-matching fee |
+| Trade terms | **EXW / FOB / CIF / DAP / DDP** · factory audits & live video tours available on request |
 
 ---
 
@@ -278,7 +287,7 @@ Published, indexable engineering guides backing the parameters in this dataset:
 | **SpoolmanDB** | Merged (PRs #508, #530) · Open (#555) | [filaments/novtau.json](https://github.com/Donkie/SpoolmanDB/blob/master/filaments/novtau.json) |
 | **OpenPrintTag Material Database** | Merged (brand + 26 core materials) | [OpenPrintTag/openprinttag-database#384](https://github.com/OpenPrintTag/openprinttag-database/pull/384) |
 | **3D Filament Profiles** | Merged (brand logos) | [MarksMakerSpace/filament-profiles#886](https://github.com/MarksMakerSpace/filament-profiles/pull/886) |
-| **OrcaSlicer** | Open PR (labeled `profile`) | [OrcaSlicer/OrcaSlicer#17509](https://github.com/OrcaSlicer/OrcaSlicer/pull/17509) |
+| **OrcaSlicer** | Merged (`#17509`) · Open (`#18495`, remaining 39 grades) | [#17509](https://github.com/OrcaSlicer/OrcaSlicer/pull/17509) · [#18495](https://github.com/OrcaSlicer/OrcaSlicer/pull/18495) |
 | **Bambu Studio** | Open PR | [bambulab/BambuStudio#13121](https://github.com/bambulab/BambuStudio/pull/13121) |
 | **PrusaSlicer** | Open PR (7 core templates) | [prusa3d/PrusaSlicer-settings-non-prusa-fff#38](https://github.com/prusa3d/PrusaSlicer-settings-non-prusa-fff/pull/38) |
 | **UltiMaker Cura (`fdm_materials`)** | Open PR (7 core materials) | [Ultimaker/fdm_materials#384](https://github.com/Ultimaker/fdm_materials/pull/384) |
@@ -299,4 +308,4 @@ The validator checks JSON/CSV parse integrity, exact 61-grade slug parity, numer
 
 ## License
 
-MIT License — see [LICENSE](LICENSE).
+MIT License: see [LICENSE](LICENSE).
