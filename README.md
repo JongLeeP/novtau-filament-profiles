@@ -261,6 +261,7 @@ Published, indexable engineering guides backing the parameters in this dataset:
 - **Print-Farm Filament Consumption & Spool Reorder Calculator (1 kg vs 3 kg vs 5 kg)**: https://novtau.com/print-farm-spool-reorder-calculator (calculate monthly print-farm burn, 66-80% changeover labor savings across verified spool tare weights 145 g / 376 g / 598 g, safety-stock reorder triggers, and 10-spool export carton CBM).
 - **3D Filament Annealing & Post-Processing Guide (61 Grades)**: https://novtau.com/filament-annealing-post-processing-guide (interactive oven soak schedule, dimensional shrinkage margins, vapor-smoothing safety boundaries, and Rev. 1.0 TDS links across all 61 NOVTAU grades).
 - **3D Filament Chemical Resistance & Solvent Guide (61 Grades)**: https://novtau.com/filament-chemical-resistance-guide (interactive 10-media chemical/fuel/IPA/acetone/coolant exposure matrix, qualitative screening verdicts, and Rev. 1.0 TDS links across all 61 NOVTAU grades).
+- **3D Printer Filament Strength, Stiffness & Impact Resistance Guide (61 Grades)**: https://novtau.com/filament-strength-impact-stiffness-guide (interactive 61-grade mechanical selector comparing X-Y stiffness, drop impact toughness, Z-axis layer adhesion, GT106 PETG Basic baseline, and Rev. 1.0 TDS links).
 | **Print-Farm Filament Cost Calculator** | https://novtau.com/filament-cost-calculator |
 | **Export Carton & Freight CBM Calculator** | https://novtau.com/export-carton-calculator |
 | **Hugging Face Dataset** | https://huggingface.co/datasets/NOVTAU/novtau-filament-specs |
