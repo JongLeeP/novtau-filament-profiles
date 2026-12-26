@@ -256,6 +256,7 @@ Published, indexable engineering guides backing the parameters in this dataset:
 | **Filament Drying Calculator (61 Grades)** | https://novtau.com/filament-drying-calculator |
 | **Tolerance & Compliance Checker (±0.02 mm)** | https://novtau.com/filament-tolerance-compliance-checker |
 | **Filament Weight-to-Length Calculator** | https://novtau.com/filament-weight-length-calculator |
+- **Nozzle Size, Abrasive Wear & Enclosure Guide (61 Grades):** https://novtau.com/filament-nozzle-compatibility-guide — interactive brass vs hardened steel vs ruby/SiC wear checker, 0.2–0.8 mm jam risk, and chamber/extruder rules across all 61 grades.
 | **Print-Farm Filament Cost Calculator** | https://novtau.com/filament-cost-calculator |
 | **Export Carton & Freight CBM Calculator** | https://novtau.com/export-carton-calculator |
 | **Hugging Face Dataset** | https://huggingface.co/datasets/NOVTAU/novtau-filament-specs |
