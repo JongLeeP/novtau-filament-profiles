@@ -257,6 +257,7 @@ Published, indexable engineering guides backing the parameters in this dataset:
 | **Tolerance & Compliance Checker (±0.02 mm)** | https://novtau.com/filament-tolerance-compliance-checker |
 | **Filament Weight-to-Length Calculator** | https://novtau.com/filament-weight-length-calculator |
 - **Nozzle Size, Abrasive Wear & Enclosure Guide (61 Grades):** https://novtau.com/filament-nozzle-compatibility-guide — interactive brass vs hardened steel vs ruby/SiC wear checker, 0.2–0.8 mm jam risk, and chamber/extruder rules across all 61 grades.
+- **[Filament Heat Resistance, Hot-Car & Outdoor UV Guide (61 Grades)](https://novtau.com/filament-heat-resistance-guide)**: Interactive 4-tier service temperature ladder (Indoor <= 50 C, Warm 55-75 C, Hot Car 80-100 C, Industrial > 100 C) with outdoor UV stability, enclosure rules, and Rev. 1.0 TDS parameters
 | **Print-Farm Filament Cost Calculator** | https://novtau.com/filament-cost-calculator |
 | **Export Carton & Freight CBM Calculator** | https://novtau.com/export-carton-calculator |
 | **Hugging Face Dataset** | https://huggingface.co/datasets/NOVTAU/novtau-filament-specs |
