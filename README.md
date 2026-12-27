@@ -274,6 +274,8 @@ Published, indexable engineering guides backing the parameters in this dataset:
 | **Layer Adhesion, Z-Strength & Delamination Guide (61 Grades)** | https://novtau.com/filament-layer-adhesion-z-strength-delamination-guide |
 | **Brass Heat-Set Insert & Fastener Guide (61 Grades)** | https://novtau.com/filament-brass-heat-set-insert-fastener-guide |
 | **Flow Rate & Extrusion Multiplier Calibration Guide (61 Grades)** | https://novtau.com/filament-flow-rate-extrusion-multiplier-calibration-guide |
+- **3D Printer First Layer, Z-Offset & Bed Leveling Calibration Guide (61 Grades)**: https://novtau.com/filament-first-layer-z-offset-bed-leveling-guide (interactive 61-grade Z-offset & squish workbench covering Textured/Smooth PEI, G10/FR4, Glass+Glue offsets, 0.4/0.6/0.8 mm geometry, PETG/TPU release barriers, and Rev. 1.0 TDS bed temps).
+- **Pressure Advance & Linear Advance K-Factor Calibration Guide (61 Grades)**: https://novtau.com/filament-pressure-advance-linear-advance-guide (interactive 61-grade Klipper PA & Marlin/Bambu Studio M900 K-factor calculator with tower height formula, 0.4/0.6/0.8 mm nozzle scaling, corner diagnostics, and soft TPU 75A-85A PA-off rules).
 | **Print-Farm Filament Cost Calculator** | https://novtau.com/filament-cost-calculator |
 | **Export Carton & Freight CBM Calculator** | https://novtau.com/export-carton-calculator |
 | **Hugging Face Dataset** | https://huggingface.co/datasets/NOVTAU/novtau-filament-specs |
