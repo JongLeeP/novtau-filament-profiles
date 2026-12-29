@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_date": "2026-12-02",
+  "generated_date": "2026-12-29",
   "manufacturer": {
     "company": "Novtau Technology Co., Ltd.",
     "brand": "NOVTAU",
@@ -899,7 +899,7 @@
       "tds_pdf_url": "https://novtau.com/downloads/novtau-tpu-95a-high-flow-tds-v1.pdf",
       "tds_doc_id": "TDS-TPU-95A-HF-V1",
       "compliance_tier": "batch-coa-on-request",
-      "stock_colors": 12,
+      "stock_colors": 6,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request"
     },
     {
@@ -932,7 +932,7 @@
       "tds_pdf_url": "https://novtau.com/downloads/novtau-tpu-flexible-tds-v1.pdf",
       "tds_doc_id": "TDS-TPU-FLEXIBLE-V1",
       "compliance_tier": "batch-coa-on-request",
-      "stock_colors": 12,
+      "stock_colors": 31,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request",
       "grade_variants": [
         {
@@ -1707,7 +1707,7 @@
       "tds_pdf_url": "https://novtau.com/downloads/novtau-tpu-85a-tds-v1.pdf",
       "tds_doc_id": "TDS-TPU-85A-V1",
       "compliance_tier": "batch-coa-on-request",
-      "stock_colors": 12,
+      "stock_colors": 10,
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request"
     },
     {
@@ -2240,7 +2240,7 @@
       "compliance_scope": "PLA RoHS/REACH/MSDS only; compliance documentation for non-PLA grades available on request"
     }
   ],
-  "total_stock_colors": 477,
+  "total_stock_colors": 488,
   "tds_catalog": {
     "revision": "Rev. 1.0",
     "generated_at": "2026-12-02T04:42:42Z",

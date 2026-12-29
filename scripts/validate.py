@@ -46,7 +46,7 @@ REQUIRED_JSON_FIELDS = {
 }
 
 EXPECTED_TDS_COUNT = 61
-EXPECTED_STOCK_COLORS = 477
+EXPECTED_STOCK_COLORS = 488
 TDS_URL_PREFIX = "https://novtau.com/downloads/novtau-"
 TDS_URL_SUFFIX = "-tds-v1.pdf"
 

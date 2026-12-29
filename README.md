@@ -151,7 +151,7 @@ Every published grade now ships its own single-page **Rev. 1.0 Technical Data Sh
 - **Document index (human):** https://novtau.com/technical-documents
 - **URL pattern:** `https://novtau.com/downloads/novtau-<slug>-tds-v1.pdf`
 - **Coverage:** 61 of 61 grades (100%), 1 page each, revision `Rev. 1.0`
-- **Stock colors:** **477** total live colors across all grades (`grades[].stock_colors`, `total_stock_colors` at JSON root)
+- **Stock colors:** **488** total live colors across all grades (`grades[].stock_colors`, `total_stock_colors` at JSON root)
 - **Compliance tiers:** 20 grades carry the PLA RoHS/REACH/MSDS tested reference, 1 grade (`petg-basic`) carries the GT106 COA reference, 40 grades are batch-COA-on-request
 - **Legacy alias:** `https://novtau.com/downloads/novtau-petg-tds-v1.pdf` remains live for `petg-basic` link compatibility
 
@@ -179,8 +179,8 @@ Every published grade now ships its own single-page **Rev. 1.0 Technical Data Sh
 | [`asa`](https://novtau.com/filaments/asa) | ASA | ABS / ASA | 12 | `TDS-ASA-V1` | [PDF](https://novtau.com/downloads/novtau-asa-tds-v1.pdf) |
 | [`abs-gf`](https://novtau.com/filaments/abs-gf) | ABS-GF | ABS / ASA | 2 | `TDS-ABS-GF-V1` | [PDF](https://novtau.com/downloads/novtau-abs-gf-tds-v1.pdf) |
 | [`asa-cf`](https://novtau.com/filaments/asa-cf) | ASA-CF | ABS / ASA | 1 | `TDS-ASA-CF-V1` | [PDF](https://novtau.com/downloads/novtau-asa-cf-tds-v1.pdf) |
-| [`tpu-95a-high-flow`](https://novtau.com/filaments/tpu-95a-high-flow) | TPU 95A High-Flow | TPU | 12 | `TDS-TPU-95A-HF-V1` | [PDF](https://novtau.com/downloads/novtau-tpu-95a-high-flow-tds-v1.pdf) |
-| [`tpu-flexible`](https://novtau.com/filaments/tpu-flexible) | TPU Flexible | TPU | 12 | `TDS-TPU-FLEXIBLE-V1` | [PDF](https://novtau.com/downloads/novtau-tpu-flexible-tds-v1.pdf) |
+| [`tpu-95a-high-flow`](https://novtau.com/filaments/tpu-95a-high-flow) | TPU 95A High-Flow | TPU | 6 | `TDS-TPU-95A-HF-V1` | [PDF](https://novtau.com/downloads/novtau-tpu-95a-high-flow-tds-v1.pdf) |
+| [`tpu-flexible`](https://novtau.com/filaments/tpu-flexible) | TPU Flexible | TPU | 31 | `TDS-TPU-FLEXIBLE-V1` | [PDF](https://novtau.com/downloads/novtau-tpu-flexible-tds-v1.pdf) |
 | [`pc`](https://novtau.com/filaments/pc) | PC | PC | 3 | `TDS-PC-V1` | [PDF](https://novtau.com/downloads/novtau-pc-tds-v1.pdf) |
 | [`pa6-cf`](https://novtau.com/filaments/pa6-cf) | PA6-CF | PA / PET | 1 | `TDS-PA6-CF-V1` | [PDF](https://novtau.com/downloads/novtau-pa6-cf-tds-v1.pdf) |
 | [`pet-cf`](https://novtau.com/filaments/pet-cf) | PET-CF | PA / PET | 1 | `TDS-PET-CF-V1` | [PDF](https://novtau.com/downloads/novtau-pet-cf-tds-v1.pdf) |
@@ -203,7 +203,7 @@ Every published grade now ships its own single-page **Rev. 1.0 Technical Data Sh
 | [`asa-gf`](https://novtau.com/filaments/asa-gf) | ASA-GF | ABS / ASA | 1 | `TDS-ASA-GF-V1` | [PDF](https://novtau.com/downloads/novtau-asa-gf-tds-v1.pdf) |
 | [`tpu-75a`](https://novtau.com/filaments/tpu-75a) | TPU 75A | TPU | 5 | `TDS-TPU-75A-V1` | [PDF](https://novtau.com/downloads/novtau-tpu-75a-tds-v1.pdf) |
 | [`tpu-80a`](https://novtau.com/filaments/tpu-80a) | TPU 80A | TPU | 4 | `TDS-TPU-80A-V1` | [PDF](https://novtau.com/downloads/novtau-tpu-80a-tds-v1.pdf) |
-| [`tpu-85a`](https://novtau.com/filaments/tpu-85a) | TPU 85A | TPU | 12 | `TDS-TPU-85A-V1` | [PDF](https://novtau.com/downloads/novtau-tpu-85a-tds-v1.pdf) |
+| [`tpu-85a`](https://novtau.com/filaments/tpu-85a) | TPU 85A | TPU | 10 | `TDS-TPU-85A-V1` | [PDF](https://novtau.com/downloads/novtau-tpu-85a-tds-v1.pdf) |
 | [`tpu-90a`](https://novtau.com/filaments/tpu-90a) | TPU 90A | TPU | 11 | `TDS-TPU-90A-V1` | [PDF](https://novtau.com/downloads/novtau-tpu-90a-tds-v1.pdf) |
 | [`tpu-98a`](https://novtau.com/filaments/tpu-98a) | TPU 98A | TPU | 1 | `TDS-TPU-98A-V1` | [PDF](https://novtau.com/downloads/novtau-tpu-98a-tds-v1.pdf) |
 | [`tpu-72d`](https://novtau.com/filaments/tpu-72d) | TPU 72D | TPU | 7 | `TDS-TPU-72D-V1` | [PDF](https://novtau.com/downloads/novtau-tpu-72d-tds-v1.pdf) |
@@ -322,7 +322,7 @@ Run the built-in validator (Python 3.10+, standard library only):
 python scripts/validate.py
 ```
 
-The validator checks JSON/CSV parse integrity, exact 61-grade slug parity, numeric temperature/drying bounds, PETG GT106 applicability exclusions, PLA-only compliance wording, 61/61 Rev. 1.0 TDS URL coverage, the 477 stock-color total, and scans the repository for accidental local paths or credentials.
+The validator checks JSON/CSV parse integrity, exact 61-grade slug parity, numeric temperature/drying bounds, PETG GT106 applicability exclusions, PLA-only compliance wording, 61/61 Rev. 1.0 TDS URL coverage, the 488 stock-color total, and scans the repository for accidental local paths or credentials.
 
 ---
 
